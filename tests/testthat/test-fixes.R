@@ -1,5 +1,5 @@
 test_that("the fixes of the package are valid", {
-  expect_no_error(fixes_load())
+  expect_no_error(fixes_check_seasons(fixes_load(), history_seasons()))
 })
 
 test_that("fixes_load() reads one fix per record", {
@@ -210,4 +210,31 @@ test_that("fixes_apply() doesn't change the wrong game", {
     fixes_apply(fix_games(), fix(gsis = "NA", game_id = "2025_03_CC_DD"))
     fixes_apply(fix_games(), fix(gsis = "NA"))
   })
+})
+
+test_that("fixes_check_seasons() fails if a fix is of a frozen season", {
+  fixes <- rbind(fix(), fix(game_id = "2026_01_AA_BB"))
+
+  expect_no_error(fixes_check_seasons(fixes, 1999:2024))
+  expect_no_error(fixes_check_seasons(fixes[0, ], 1999:2026))
+  expect_snapshot(fixes_check_seasons(fixes, 1999:2025), error = TRUE)
+})
+
+test_that("fixes_drop_season() only removes the records of the season", {
+  lines <- c(
+    "# the header",
+    "# game_id: 2025_01_AA_BB",
+    "",
+    "game_id: 2025_01_AA_BB",
+    "reason: long",
+    "  text",
+    "",
+    "reason: the game_id: 2025_01_AA_BB",
+    "game_id: 2026_01_AA_BB",
+    "",
+    "gsis: 2",
+    "game_id: 2025_02_AA_BB"
+  )
+
+  expect_equal(fixes_drop_season(lines, 2025), lines[c(1:2, 7:9)])
 })

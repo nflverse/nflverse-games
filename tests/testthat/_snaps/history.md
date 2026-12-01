@@ -1,4 +1,4 @@
-# the history of the package is valid and was never edited
+# the history of the package is valid and no file changed by accident
 
     Code
       writeLines(md5)
@@ -61,7 +61,7 @@
 # history_load() fails if a season or the columns are wrong
 
     Code
-      file.copy(file.path(dir, "2000.csv"), file.path(dir, "2002.csv"))
+      file.copy(file.path(dir, "fixed_2000.csv"), file.path(dir, "fixed_2002.csv"))
     Output
       [1] TRUE
     Code
@@ -70,7 +70,7 @@
       Error:
       ! Invalid history: missing seasons, duplicated game_id, missing or duplicated gsis
     Code
-      file.remove(file.path(dir, c("2000.csv", "2002.csv")))
+      file.remove(file.path(dir, c("fixed_2000.csv", "fixed_2002.csv")))
     Output
       [1] TRUE TRUE
     Code
@@ -79,11 +79,11 @@
       Error:
       ! Invalid history: missing seasons
     Code
-      writeLines(sub("surface", "grass", first), file.path(dir, "1999.csv"))
+      writeLines(sub("surface", "grass", first), file.path(dir, "fixed_1999.csv"))
       history_load(dir)
     Condition
       Error:
-      ! Can't read 1999.csv: not all columns named in 'colClasses' exist
+      ! Can't read fixed_1999.csv: not all columns named in 'colClasses' exist
 
 # history_validate() reports every problem
 

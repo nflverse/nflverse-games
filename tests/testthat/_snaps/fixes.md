@@ -234,3 +234,11 @@
       Error:
       ! Manual fixes must use gsis if the game has one: 2025_01_AA_BB
 
+# fixes_check_seasons() fails if a fix is of a frozen season
+
+    Code
+      fixes_check_seasons(fixes, 1999:2025)
+    Condition
+      Error:
+      ! Manual fixes of frozen seasons, edit fixed_{season}.csv instead: 2025_01_AA_BB
+

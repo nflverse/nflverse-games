@@ -46,7 +46,9 @@ games_columns <- c(
   stadium = "character"
 )
 
-# `core` is the output of core_parse() and `sources` a list of stored sources
+# `history` has the fixed files, so only the current seasons get sources and
+# fixes. `core` is the output of core_parse() and `sources` a list of stored
+# sources.
 merge_games <- function(history, core, sources, fixes) {
   both <- intersect(history$season, core$season)
   if (length(both) > 0) {
@@ -56,22 +58,23 @@ merge_games <- function(history, core, sources, fixes) {
       call. = FALSE
     )
   }
+  fixes_check_seasons(fixes, unique(history$season))
 
-  core <- merge_sources(core, sources)
-  core <- merge_fill(core)
-  games <- rbind(history[names(games_columns)], core)
+  games <- rbind(history, merge_current(core, sources, fixes))
+  rownames(games) <- NULL
+  games
+}
+
+merge_current <- function(core, sources, fixes) {
+  games <- merge_fill(merge_sources(core, sources))
 
   # `pfr` follows a fixed date or team, but a fix of `pfr` itself wins
   is_pfr <- fixes$column == "pfr"
   games <- fixes_apply(games, fixes[!is_pfr, ])
-  is_core <- games$season %in% core$season
-  games$pfr[is_core] <- pfr_guess(
-    games$gameday[is_core],
-    games$home_team[is_core]
-  )
+  games$pfr <- pfr_guess(games$gameday, games$home_team)
   games <- fixes_apply(games, fixes[is_pfr, ])
 
-  merge_rest(core_compute(games), history)
+  core_compute(games)
 }
 
 # Adds the columns of the sources by `gsis`. A value of the core stays if the
@@ -99,21 +102,4 @@ merge_fill <- function(core) {
     )
   }
   core[names(games_columns)]
-}
-
-# In these seasons, Lee's file has rest days of the dates before rescheduling
-merge_rest_wrong <- c(2019L, 2021L)
-
-# Rest days in Lee's file that don't follow from the dates stay as they are,
-# unless they are known to be wrong or a fix changed them.
-merge_rest <- function(games, history) {
-  row <- match(history$game_id, games$game_id)
-  before <- core_rest(history)
-  for (side in c("away", "home")) {
-    col <- paste0(side, "_rest")
-    keep <- mapply(identical, games[[col]][row], before[[side]]) &
-      !history$season %in% merge_rest_wrong
-    games[[col]][row[keep]] <- history[[col]][keep]
-  }
-  games
 }
