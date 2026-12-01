@@ -19,7 +19,7 @@
 
 ### Tests
 
-- Every function has tests. Only functions that call live sources (`*_fetch()`, `api_request_games()`, `gamebook_rosters()`, `release_gh()`) are mocked instead.
+- Every function has tests. Only functions that call live sources (`*_fetch()`, `api_request_games()`, `gamebook_rosters()`, `release_gh()`, `release_nflversedata()`) are mocked instead.
 - Tests never call live sources, and don't need the private packages.
 - `R CMD check` skips snapshot tests, so also run `CI=true Rscript -e 'devtools::test(stop_on_failure = TRUE)'`.
 - Check new tests with deliberate bugs, in a copy of the repo.
