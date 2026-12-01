@@ -1505,6 +1505,56 @@ reason: ID of 2010_10_SEA_ARI
 evidence: https://www.espn.com/nfl/game/_/gameId/301114030
 date: 2026-12-01
 
+game_id: 2010_13_STL_ARI
+gsis: 55003
+column: roof
+from: closed
+to: open
+reason: the media guide of the Cardinals lists the game as played with an
+  open roof, and the gamebook has the weather
+evidence: https://static.clubs.nfl.com/image/upload/cardinals/rx6pm2oso1ivicovmtne.pdf
+date: 2026-12-01
+
+game_id: 2010_16_DAL_ARI
+gsis: 55041
+column: roof
+from: closed
+to: open
+reason: the media guide of the Cardinals lists the game as played with an
+  open roof, and the gamebook has the weather
+evidence: https://static.clubs.nfl.com/image/upload/cardinals/rx6pm2oso1ivicovmtne.pdf
+date: 2026-12-01
+
+game_id: 2011_09_STL_ARI
+gsis: 55289
+column: roof
+from: closed
+to: open
+reason: the media guide of the Cardinals lists the game as played with an
+  open roof, and the gamebook has the weather
+evidence: https://static.clubs.nfl.com/image/upload/cardinals/rx6pm2oso1ivicovmtne.pdf
+date: 2026-12-01
+
+game_id: 2011_13_DAL_ARI
+gsis: 55351
+column: roof
+from: closed
+to: open
+reason: the media guide of the Cardinals lists the game as played with an
+  open roof, and the gamebook has the weather
+evidence: https://static.clubs.nfl.com/image/upload/cardinals/rx6pm2oso1ivicovmtne.pdf
+date: 2026-12-01
+
+game_id: 2011_14_SF_ARI
+gsis: 55367
+column: roof
+from: closed
+to: open
+reason: the media guide of the Cardinals lists the game as played with an
+  open roof, and the gamebook has the weather
+evidence: https://static.clubs.nfl.com/image/upload/cardinals/rx6pm2oso1ivicovmtne.pdf
+date: 2026-12-01
+
 game_id: 2011_17_CHI_MIN
 gsis: 55411
 column: home_qb_id
@@ -1541,6 +1591,36 @@ reason: wrong starting QB. Gamebook and play-by-play agree
 evidence: https://github.com/nflverse/nfldata/issues/47
 date: 2026-12-01
 
+game_id: 2012_08_SF_ARI
+gsis: 55621
+column: roof
+from: closed
+to: open
+reason: the media guide of the Cardinals lists the game as played with an
+  open roof, and the gamebook has the weather
+evidence: https://static.clubs.nfl.com/image/upload/cardinals/rx6pm2oso1ivicovmtne.pdf
+date: 2026-12-01
+
+game_id: 2012_15_DET_ARI
+gsis: 55721
+column: roof
+from: closed
+to: open
+reason: the media guide of the Cardinals lists the game as played with an
+  open roof, and the gamebook has the weather
+evidence: https://static.clubs.nfl.com/image/upload/cardinals/rx6pm2oso1ivicovmtne.pdf
+date: 2026-12-01
+
+game_id: 2012_16_CHI_ARI
+gsis: 55741
+column: roof
+from: closed
+to: open
+reason: the media guide of the Cardinals lists the game as played with an
+  open roof, and the gamebook has the weather
+evidence: https://static.clubs.nfl.com/image/upload/cardinals/rx6pm2oso1ivicovmtne.pdf
+date: 2026-12-01
+
 game_id: 2012_17_BAL_CIN
 gsis: 55746
 column: away_qb_id
@@ -1559,6 +1639,36 @@ reason: wrong starting QB. Gamebook and play-by-play agree
 evidence: https://github.com/nflverse/nfldata/issues/47
 date: 2026-12-01
 
+game_id: 2013_07_SEA_ARI
+gsis: 55929
+column: roof
+from: closed
+to: open
+reason: the media guide of the Cardinals lists the game as played with an
+  open roof, and the gamebook has the weather
+evidence: https://static.clubs.nfl.com/image/upload/cardinals/rx6pm2oso1ivicovmtne.pdf
+date: 2026-12-01
+
+game_id: 2013_14_STL_ARI
+gsis: 56040
+column: roof
+from: closed
+to: open
+reason: the media guide of the Cardinals lists the game as played with an
+  open roof, and the gamebook has the weather
+evidence: https://static.clubs.nfl.com/image/upload/cardinals/rx6pm2oso1ivicovmtne.pdf
+date: 2026-12-01
+
+game_id: 2013_17_SF_ARI
+gsis: 56089
+column: roof
+from: closed
+to: open
+reason: the media guide of the Cardinals lists the game as played with an
+  open roof, and the gamebook has the weather
+evidence: https://static.clubs.nfl.com/image/upload/cardinals/rx6pm2oso1ivicovmtne.pdf
+date: 2026-12-01
+
 game_id: 2014_17_BUF_NE
 gsis: 56417
 column: home_qb_id
@@ -1575,6 +1685,16 @@ from: Jimmy Garoppolo
 to: Tom Brady
 reason: wrong starting QB. Gamebook and play-by-play agree
 evidence: https://github.com/nflverse/nfldata/issues/47
+date: 2026-12-01
+
+game_id: 2015_11_CIN_ARI
+gsis: 56659
+column: roof
+from: closed
+to: open
+reason: the media guide of the Cardinals lists the game as played with an
+  open roof, and the gamebook has the weather
+evidence: https://static.clubs.nfl.com/image/upload/cardinals/rx6pm2oso1ivicovmtne.pdf
 date: 2026-12-01
 
 game_id: 2015_17_TEN_IND
@@ -1611,6 +1731,26 @@ from: Cam Newton
 to: Derek Anderson
 reason: wrong starting QB. Gamebook and play-by-play agree
 evidence: https://github.com/nflverse/nfldata/issues/47
+date: 2026-12-01
+
+game_id: 2016_13_WAS_ARI
+gsis: 57088
+column: roof
+from: closed
+to: open
+reason: the media guide of the Cardinals lists the game as played with an
+  open roof, and the gamebook has the weather
+evidence: https://static.clubs.nfl.com/image/upload/cardinals/rx6pm2oso1ivicovmtne.pdf
+date: 2026-12-01
+
+game_id: 2016_15_NO_ARI
+gsis: 57119
+column: roof
+from: closed
+to: open
+reason: the media guide of the Cardinals lists the game as played with an
+  open roof, and the gamebook has the weather
+evidence: https://static.clubs.nfl.com/image/upload/cardinals/rx6pm2oso1ivicovmtne.pdf
 date: 2026-12-01
 
 game_id: 2016_17_DAL_PHI
@@ -1665,6 +1805,26 @@ from: open
 to: closed
 reason: the Texans had no open roof between 2014-11-30 and 2020-11-22
 evidence: https://www.houstontexans.com/news/texans-to-open-nrg-stadium-roof-vs-patriots
+date: 2026-12-01
+
+game_id: 2017_14_TEN_ARI
+gsis: 57435
+column: roof
+from: closed
+to: open
+reason: the media guide of the Cardinals lists the game as played with an
+  open roof, and the gamebook has the weather
+evidence: https://static.clubs.nfl.com/image/upload/cardinals/rx6pm2oso1ivicovmtne.pdf
+date: 2026-12-01
+
+game_id: 2017_16_NYG_ARI
+gsis: 57470
+column: roof
+from: closed
+to: open
+reason: the media guide of the Cardinals lists the game as played with an
+  open roof, and the gamebook has the weather
+evidence: https://static.clubs.nfl.com/image/upload/cardinals/rx6pm2oso1ivicovmtne.pdf
 date: 2026-12-01
 
 game_id: 2017_17_BUF_MIA
@@ -1775,6 +1935,16 @@ reason: the gamebook has the name on the day of the game
 evidence: https://github.com/nflverse/nfldata/issues/26
 date: 2026-12-01
 
+game_id: 2018_07_DEN_ARI
+gsis: 57660
+column: roof
+from: closed
+to: open
+reason: the media guide of the Cardinals lists the game as played with an
+  open roof, and the gamebook has the weather
+evidence: https://static.clubs.nfl.com/image/upload/cardinals/rx6pm2oso1ivicovmtne.pdf
+date: 2026-12-01
+
 game_id: 2018_07_HOU_JAX
 gsis: 57665
 column: stadium
@@ -1791,6 +1961,16 @@ from: Sports Authority Field at Mile High
 to: Broncos Stadium at Mile High
 reason: the gamebook has the name on the day of the game
 evidence: https://github.com/nflverse/nfldata/issues/26
+date: 2026-12-01
+
+game_id: 2018_11_OAK_ARI
+gsis: 57723
+column: roof
+from: closed
+to: open
+reason: the media guide of the Cardinals lists the game as played with an
+  open roof, and the gamebook has the weather
+evidence: https://static.clubs.nfl.com/image/upload/cardinals/rx6pm2oso1ivicovmtne.pdf
 date: 2026-12-01
 
 game_id: 2018_11_PIT_JAX
@@ -1820,6 +2000,16 @@ reason: the gamebook has the name on the day of the game
 evidence: https://github.com/nflverse/nfldata/issues/26
 date: 2026-12-01
 
+game_id: 2018_14_DET_ARI
+gsis: 57771
+column: roof
+from: closed
+to: open
+reason: the media guide of the Cardinals lists the game as played with an
+  open roof, and the gamebook has the weather
+evidence: https://static.clubs.nfl.com/image/upload/cardinals/rx6pm2oso1ivicovmtne.pdf
+date: 2026-12-01
+
 game_id: 2018_15_CLE_DEN
 gsis: 57777
 column: stadium
@@ -1836,6 +2026,16 @@ from: TIAA Bank Stadium
 to: TIAA Bank Field
 reason: the gamebook has the name on the day of the game
 evidence: https://github.com/nflverse/nfldata/issues/26
+date: 2026-12-01
+
+game_id: 2018_16_LA_ARI
+gsis: 57802
+column: roof
+from: closed
+to: open
+reason: the media guide of the Cardinals lists the game as played with an
+  open roof, and the gamebook has the weather
+evidence: https://static.clubs.nfl.com/image/upload/cardinals/rx6pm2oso1ivicovmtne.pdf
 date: 2026-12-01
 
 game_id: 2018_17_DET_GB
@@ -1964,6 +2164,16 @@ reason: the gamebook has the name on the day of the game
 evidence: https://github.com/nflverse/nfldata/issues/26
 date: 2026-12-01
 
+game_id: 2019_09_SF_ARI
+gsis: 58021
+column: roof
+from: closed
+to: open
+reason: the media guide of the Cardinals lists the game as played with an
+  open roof, and the gamebook has the weather
+evidence: https://static.clubs.nfl.com/image/upload/cardinals/rx6pm2oso1ivicovmtne.pdf
+date: 2026-12-01
+
 game_id: 2019_09_TEN_CAR
 gsis: 58024
 column: home_qb_id
@@ -1982,6 +2192,16 @@ reason: the ID is Kyle Allen's, who played
 evidence: https://www.espn.com/nfl/game/_/gameId/401128078
 date: 2026-12-01
 
+game_id: 2019_13_LA_ARI
+gsis: 58087
+column: roof
+from: closed
+to: open
+reason: the media guide of the Cardinals lists the game as played with an
+  open roof, and the gamebook has the weather
+evidence: https://static.clubs.nfl.com/image/upload/cardinals/rx6pm2oso1ivicovmtne.pdf
+date: 2026-12-01
+
 game_id: 2019_13_TB_JAX
 gsis: 58083
 column: stadium
@@ -1998,6 +2218,16 @@ from: TIAA Bank Stadium
 to: TIAA Bank Field
 reason: the gamebook has the name on the day of the game
 evidence: https://github.com/nflverse/nfldata/issues/26
+date: 2026-12-01
+
+game_id: 2019_15_CLE_ARI
+gsis: 58118
+column: roof
+from: closed
+to: open
+reason: the media guide of the Cardinals lists the game as played with an
+  open roof, and the gamebook has the weather
+evidence: https://static.clubs.nfl.com/image/upload/cardinals/rx6pm2oso1ivicovmtne.pdf
 date: 2026-12-01
 
 game_id: 2019_15_MIN_LAC
@@ -3062,6 +3292,36 @@ reason: wrong state of the roof, the gamebook has the right one
 evidence: https://github.com/nflverse/nfldata/issues/44
 date: 2026-12-01
 
+game_id: 2023_01_ARI_WAS
+gsis: 59181
+column: ftn
+from: NA
+to: 6172
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_01_BUF_NYJ
+gsis: 59188
+column: ftn
+from: NA
+to: 6179
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_01_CAR_ATL
+gsis: 59174
+column: ftn
+from: NA
+to: 6165
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
 game_id: 2023_01_CIN_CLE
 gsis: 59176
 column: stadium
@@ -3069,6 +3329,126 @@ from: FirstEnergy Stadium
 to: Cleveland Browns Stadium
 reason: the gamebook has the name on the day of the game
 evidence: https://github.com/nflverse/nfldata/issues/24
+date: 2026-12-01
+
+game_id: 2023_01_CIN_CLE
+gsis: 59176
+column: ftn
+from: NA
+to: 6167
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_01_DAL_NYG
+gsis: 59187
+column: ftn
+from: NA
+to: 6178
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_01_DET_KC
+gsis: 59173
+column: ftn
+from: NA
+to: 6164
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_01_GB_CHI
+gsis: 59182
+column: ftn
+from: NA
+to: 6173
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_01_HOU_BAL
+gsis: 59175
+column: ftn
+from: NA
+to: 6166
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_01_JAX_IND
+gsis: 59177
+column: ftn
+from: NA
+to: 6168
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_01_LA_SEA
+gsis: 59186
+column: ftn
+from: NA
+to: 6177
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_01_LV_DEN
+gsis: 59183
+column: ftn
+from: NA
+to: 6174
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_01_MIA_LAC
+gsis: 59184
+column: ftn
+from: NA
+to: 6175
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_01_PHI_NE
+gsis: 59185
+column: ftn
+from: NA
+to: 6176
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_01_SF_PIT
+gsis: 59180
+column: ftn
+from: NA
+to: 6171
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_01_TB_MIN
+gsis: 59178
+column: ftn
+from: NA
+to: 6169
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
 date: 2026-12-01
 
 game_id: 2023_01_TEN_NO
@@ -3080,6 +3460,46 @@ reason: the gamebook has the name on the day of the game
 evidence: https://github.com/nflverse/nfldata/issues/23
 date: 2026-12-01
 
+game_id: 2023_01_TEN_NO
+gsis: 59179
+column: ftn
+from: NA
+to: 6170
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_02_BAL_CIN
+gsis: 59192
+column: ftn
+from: NA
+to: 6183
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_02_CHI_TB
+gsis: 59196
+column: ftn
+from: NA
+to: 6187
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_02_CLE_PIT
+gsis: 59204
+column: ftn
+from: NA
+to: 6195
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
 game_id: 2023_02_GB_ATL
 gsis: 59190
 column: roof
@@ -3087,6 +3507,16 @@ from: open
 to: closed
 reason: wrong state of the roof, the gamebook has the right one
 evidence: https://github.com/nflverse/nfldata/issues/44
+date: 2026-12-01
+
+game_id: 2023_02_GB_ATL
+gsis: 59190
+column: ftn
+from: NA
+to: 6181
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
 date: 2026-12-01
 
 game_id: 2023_02_IND_HOU
@@ -3098,6 +3528,16 @@ reason: wrong state of the roof, the gamebook has the right one
 evidence: https://github.com/nflverse/nfldata/issues/44
 date: 2026-12-01
 
+game_id: 2023_02_IND_HOU
+gsis: 59194
+column: ftn
+from: NA
+to: 6185
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
 game_id: 2023_02_KC_JAX
 gsis: 59195
 column: stadium
@@ -3105,6 +3545,26 @@ from: TIAA Bank Stadium
 to: EverBank Stadium
 reason: the gamebook has the name on the day of the game
 evidence: https://github.com/nflverse/nfldata/issues/26
+date: 2026-12-01
+
+game_id: 2023_02_KC_JAX
+gsis: 59195
+column: ftn
+from: NA
+to: 6186
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_02_LAC_TEN
+gsis: 59197
+column: ftn
+from: NA
+to: 6188
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
 date: 2026-12-01
 
 game_id: 2023_02_LV_BUF
@@ -3116,6 +3576,56 @@ reason: the gamebook has the name on the day of the game
 evidence: https://github.com/nflverse/nfldata/issues/26
 date: 2026-12-01
 
+game_id: 2023_02_LV_BUF
+gsis: 59191
+column: ftn
+from: NA
+to: 6182
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_02_MIA_NE
+gsis: 59202
+column: ftn
+from: NA
+to: 6193
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_02_MIN_PHI
+gsis: 59189
+column: ftn
+from: NA
+to: 6180
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_02_NO_CAR
+gsis: 59203
+column: ftn
+from: NA
+to: 6194
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_02_NYG_ARI
+gsis: 59198
+column: ftn
+from: NA
+to: 6189
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
 game_id: 2023_02_NYJ_DAL
 gsis: 59200
 column: roof
@@ -3123,6 +3633,86 @@ from: open
 to: closed
 reason: wrong state of the roof, the gamebook has the right one
 evidence: https://github.com/nflverse/nfldata/issues/44
+date: 2026-12-01
+
+game_id: 2023_02_NYJ_DAL
+gsis: 59200
+column: ftn
+from: NA
+to: 6191
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_02_SEA_DET
+gsis: 59193
+column: ftn
+from: NA
+to: 6184
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_02_SF_LA
+gsis: 59199
+column: ftn
+from: NA
+to: 6190
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_02_WAS_DEN
+gsis: 59201
+column: ftn
+from: NA
+to: 6192
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_03_ATL_DET
+gsis: 59208
+column: ftn
+from: NA
+to: 6199
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_03_BUF_WAS
+gsis: 59214
+column: ftn
+from: NA
+to: 6205
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_03_CAR_SEA
+gsis: 59215
+column: ftn
+from: NA
+to: 6206
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_03_CHI_KC
+gsis: 59217
+column: ftn
+from: NA
+to: 6208
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
 date: 2026-12-01
 
 game_id: 2023_03_DAL_ARI
@@ -3134,6 +3724,26 @@ reason: wrong state of the roof, the gamebook has the right one
 evidence: https://github.com/nflverse/nfldata/issues/44
 date: 2026-12-01
 
+game_id: 2023_03_DAL_ARI
+gsis: 59216
+column: ftn
+from: NA
+to: 6207
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_03_DEN_MIA
+gsis: 59211
+column: ftn
+from: NA
+to: 6202
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
 game_id: 2023_03_HOU_JAX
 gsis: 59210
 column: stadium
@@ -3141,6 +3751,96 @@ from: TIAA Bank Stadium
 to: EverBank Stadium
 reason: the gamebook has the name on the day of the game
 evidence: https://github.com/nflverse/nfldata/issues/26
+date: 2026-12-01
+
+game_id: 2023_03_HOU_JAX
+gsis: 59210
+column: ftn
+from: NA
+to: 6201
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_03_IND_BAL
+gsis: 59206
+column: ftn
+from: NA
+to: 6197
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_03_LAC_MIN
+gsis: 59212
+column: ftn
+from: NA
+to: 6203
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_03_LA_CIN
+gsis: 59220
+column: ftn
+from: NA
+to: 6211
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_03_NE_NYJ
+gsis: 59213
+column: ftn
+from: NA
+to: 6204
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_03_NO_GB
+gsis: 59209
+column: ftn
+from: NA
+to: 6200
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_03_NYG_SF
+gsis: 59205
+column: ftn
+from: NA
+to: 6196
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_03_PHI_TB
+gsis: 59219
+column: ftn
+from: NA
+to: 6210
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_03_PIT_LV
+gsis: 59218
+column: ftn
+from: NA
+to: 6209
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
 date: 2026-12-01
 
 game_id: 2023_03_TEN_CLE
@@ -3152,6 +3852,36 @@ reason: the gamebook has the name on the day of the game
 evidence: https://github.com/nflverse/nfldata/issues/24
 date: 2026-12-01
 
+game_id: 2023_03_TEN_CLE
+gsis: 59207
+column: ftn
+from: NA
+to: 6198
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_04_ARI_SF
+gsis: 59234
+column: ftn
+from: NA
+to: 6225
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_04_ATL_JAX
+gsis: 59222
+column: ftn
+from: NA
+to: 6213
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
 game_id: 2023_04_BAL_CLE
 gsis: 59226
 column: stadium
@@ -3159,6 +3889,56 @@ from: FirstEnergy Stadium
 to: Cleveland Browns Stadium
 reason: the gamebook has the name on the day of the game
 evidence: https://github.com/nflverse/nfldata/issues/24
+date: 2026-12-01
+
+game_id: 2023_04_BAL_CLE
+gsis: 59226
+column: ftn
+from: NA
+to: 6217
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_04_CIN_TEN
+gsis: 59231
+column: ftn
+from: NA
+to: 6222
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_04_DEN_CHI
+gsis: 59225
+column: ftn
+from: NA
+to: 6216
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_04_DET_GB
+gsis: 59221
+column: ftn
+from: NA
+to: 6212
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_04_KC_NYJ
+gsis: 59235
+column: ftn
+from: NA
+to: 6226
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
 date: 2026-12-01
 
 game_id: 2023_04_LA_IND
@@ -3170,6 +3950,26 @@ reason: wrong state of the roof, the gamebook has the right one
 evidence: https://github.com/nflverse/nfldata/issues/44
 date: 2026-12-01
 
+game_id: 2023_04_LA_IND
+gsis: 59228
+column: ftn
+from: NA
+to: 6219
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_04_LV_LAC
+gsis: 59232
+column: ftn
+from: NA
+to: 6223
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
 game_id: 2023_04_MIA_BUF
 gsis: 59223
 column: stadium
@@ -3177,6 +3977,36 @@ from: New Era Field
 to: Highmark Stadium
 reason: the gamebook has the name on the day of the game
 evidence: https://github.com/nflverse/nfldata/issues/26
+date: 2026-12-01
+
+game_id: 2023_04_MIA_BUF
+gsis: 59223
+column: ftn
+from: NA
+to: 6214
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_04_MIN_CAR
+gsis: 59224
+column: ftn
+from: NA
+to: 6215
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_04_NE_DAL
+gsis: 59233
+column: ftn
+from: NA
+to: 6224
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
 date: 2026-12-01
 
 game_id: 2023_04_PIT_HOU
@@ -3188,6 +4018,26 @@ reason: wrong state of the roof, the gamebook has the right one
 evidence: https://github.com/nflverse/nfldata/issues/44
 date: 2026-12-01
 
+game_id: 2023_04_PIT_HOU
+gsis: 59227
+column: ftn
+from: NA
+to: 6218
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_04_SEA_NYG
+gsis: 59236
+column: ftn
+from: NA
+to: 6227
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
 game_id: 2023_04_TB_NO
 gsis: 59229
 column: stadium
@@ -3195,6 +4045,226 @@ from: Mercedes-Benz Superdome
 to: Caesars Superdome
 reason: the gamebook has the name on the day of the game
 evidence: https://github.com/nflverse/nfldata/issues/23
+date: 2026-12-01
+
+game_id: 2023_04_TB_NO
+gsis: 59229
+column: ftn
+from: NA
+to: 6220
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_04_WAS_PHI
+gsis: 59230
+column: ftn
+from: NA
+to: 6221
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_05_BAL_PIT
+gsis: 59244
+column: ftn
+from: NA
+to: 6235
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_05_CAR_DET
+gsis: 59240
+column: ftn
+from: NA
+to: 6231
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_05_CHI_WAS
+gsis: 59237
+column: ftn
+from: NA
+to: 6228
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_05_CIN_ARI
+gsis: 59245
+column: ftn
+from: NA
+to: 6236
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_05_DAL_SF
+gsis: 59249
+column: ftn
+from: NA
+to: 6240
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_05_GB_LV
+gsis: 59250
+column: ftn
+from: NA
+to: 6241
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_05_HOU_ATL
+gsis: 59239
+column: ftn
+from: NA
+to: 6230
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_05_JAX_BUF
+gsis: 59238
+column: ftn
+from: NA
+to: 6229
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_05_KC_MIN
+gsis: 59248
+column: ftn
+from: NA
+to: 6239
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_05_NO_NE
+gsis: 59243
+column: ftn
+from: NA
+to: 6234
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_05_NYG_MIA
+gsis: 59242
+column: ftn
+from: NA
+to: 6233
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_05_NYJ_DEN
+gsis: 59247
+column: ftn
+from: NA
+to: 6238
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_05_PHI_LA
+gsis: 59246
+column: ftn
+from: NA
+to: 6237
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_05_TEN_IND
+gsis: 59241
+column: ftn
+from: NA
+to: 6232
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_06_ARI_LA
+gsis: 59262
+column: ftn
+from: NA
+to: 6253
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_06_BAL_TEN
+gsis: 59252
+column: ftn
+from: NA
+to: 6243
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_06_CAR_MIA
+gsis: 59259
+column: ftn
+from: NA
+to: 6250
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_06_DAL_LAC
+gsis: 59265
+column: ftn
+from: NA
+to: 6256
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_06_DEN_KC
+gsis: 59251
+column: ftn
+from: NA
+to: 6242
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_06_DET_TB
+gsis: 59260
+column: ftn
+from: NA
+to: 6251
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
 date: 2026-12-01
 
 game_id: 2023_06_IND_JAX
@@ -3206,6 +4276,46 @@ reason: the gamebook has the name on the day of the game
 evidence: https://github.com/nflverse/nfldata/issues/26
 date: 2026-12-01
 
+game_id: 2023_06_IND_JAX
+gsis: 59258
+column: ftn
+from: NA
+to: 6249
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_06_MIN_CHI
+gsis: 59254
+column: ftn
+from: NA
+to: 6245
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_06_NE_LV
+gsis: 59261
+column: ftn
+from: NA
+to: 6252
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_06_NO_HOU
+gsis: 59257
+column: ftn
+from: NA
+to: 6248
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
 game_id: 2023_06_NYG_BUF
 gsis: 59264
 column: stadium
@@ -3213,6 +4323,36 @@ from: New Era Field
 to: Highmark Stadium
 reason: the gamebook has the name on the day of the game
 evidence: https://github.com/nflverse/nfldata/issues/26
+date: 2026-12-01
+
+game_id: 2023_06_NYG_BUF
+gsis: 59264
+column: ftn
+from: NA
+to: 6255
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_06_PHI_NYJ
+gsis: 59263
+column: ftn
+from: NA
+to: 6254
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_06_SEA_CIN
+gsis: 59255
+column: ftn
+from: NA
+to: 6246
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
 date: 2026-12-01
 
 game_id: 2023_06_SF_CLE
@@ -3224,6 +4364,86 @@ reason: the gamebook has the name on the day of the game
 evidence: https://github.com/nflverse/nfldata/issues/24
 date: 2026-12-01
 
+game_id: 2023_06_SF_CLE
+gsis: 59256
+column: ftn
+from: NA
+to: 6247
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_06_WAS_ATL
+gsis: 59253
+column: ftn
+from: NA
+to: 6244
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_07_ARI_SEA
+gsis: 59274
+column: ftn
+from: NA
+to: 6265
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_07_ATL_TB
+gsis: 59272
+column: ftn
+from: NA
+to: 6263
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_07_BUF_NE
+gsis: 59270
+column: ftn
+from: NA
+to: 6261
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_07_CLE_IND
+gsis: 59269
+column: ftn
+from: NA
+to: 6260
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_07_DET_BAL
+gsis: 59267
+column: ftn
+from: NA
+to: 6258
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_07_GB_DEN
+gsis: 59275
+column: ftn
+from: NA
+to: 6266
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
 game_id: 2023_07_JAX_NO
 gsis: 59266
 column: stadium
@@ -3231,6 +4451,226 @@ from: Mercedes-Benz Superdome
 to: Caesars Superdome
 reason: the gamebook has the name on the day of the game
 evidence: https://github.com/nflverse/nfldata/issues/23
+date: 2026-12-01
+
+game_id: 2023_07_JAX_NO
+gsis: 59266
+column: ftn
+from: NA
+to: 6257
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_07_LAC_KC
+gsis: 59276
+column: ftn
+from: NA
+to: 6267
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_07_LV_CHI
+gsis: 59268
+column: ftn
+from: NA
+to: 6259
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_07_MIA_PHI
+gsis: 59277
+column: ftn
+from: NA
+to: 6268
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_07_PIT_LA
+gsis: 59273
+column: ftn
+from: NA
+to: 6264
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_07_SF_MIN
+gsis: 59278
+column: ftn
+from: NA
+to: 6269
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_07_WAS_NYG
+gsis: 59271
+column: ftn
+from: NA
+to: 6262
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_08_ATL_TEN
+gsis: 59287
+column: ftn
+from: NA
+to: 6278
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_08_BAL_ARI
+gsis: 59290
+column: ftn
+from: NA
+to: 6281
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_08_CHI_LAC
+gsis: 59293
+column: ftn
+from: NA
+to: 6284
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_08_CIN_SF
+gsis: 59292
+column: ftn
+from: NA
+to: 6283
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_08_CLE_SEA
+gsis: 59289
+column: ftn
+from: NA
+to: 6280
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_08_HOU_CAR
+gsis: 59280
+column: ftn
+from: NA
+to: 6271
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_08_JAX_PIT
+gsis: 59286
+column: ftn
+from: NA
+to: 6277
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_08_KC_DEN
+gsis: 59291
+column: ftn
+from: NA
+to: 6282
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_08_LA_DAL
+gsis: 59281
+column: ftn
+from: NA
+to: 6272
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_08_LV_DET
+gsis: 59294
+column: ftn
+from: NA
+to: 6285
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_08_MIN_GB
+gsis: 59282
+column: ftn
+from: NA
+to: 6273
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_08_NE_MIA
+gsis: 59284
+column: ftn
+from: NA
+to: 6275
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_08_NO_IND
+gsis: 59283
+column: ftn
+from: NA
+to: 6274
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_08_NYJ_NYG
+gsis: 59285
+column: ftn
+from: NA
+to: 6276
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_08_PHI_WAS
+gsis: 59288
+column: ftn
+from: NA
+to: 6279
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
 date: 2026-12-01
 
 game_id: 2023_08_TB_BUF
@@ -3242,6 +4682,16 @@ reason: the gamebook has the name on the day of the game
 evidence: https://github.com/nflverse/nfldata/issues/26
 date: 2026-12-01
 
+game_id: 2023_08_TB_BUF
+gsis: 59279
+column: ftn
+from: NA
+to: 6270
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
 game_id: 2023_09_ARI_CLE
 gsis: 59299
 column: stadium
@@ -3249,6 +4699,26 @@ from: FirstEnergy Stadium
 to: Cleveland Browns Stadium
 reason: the gamebook has the name on the day of the game
 evidence: https://github.com/nflverse/nfldata/issues/24
+date: 2026-12-01
+
+game_id: 2023_09_ARI_CLE
+gsis: 59299
+column: ftn
+from: NA
+to: 6290
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_09_BUF_CIN
+gsis: 59307
+column: ftn
+from: NA
+to: 6298
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
 date: 2026-12-01
 
 game_id: 2023_09_CHI_NO
@@ -3260,6 +4730,156 @@ reason: the gamebook has the name on the day of the game
 evidence: https://github.com/nflverse/nfldata/issues/23
 date: 2026-12-01
 
+game_id: 2023_09_CHI_NO
+gsis: 59303
+column: ftn
+from: NA
+to: 6294
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_09_DAL_PHI
+gsis: 59306
+column: ftn
+from: NA
+to: 6297
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_09_IND_CAR
+gsis: 59304
+column: ftn
+from: NA
+to: 6295
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_09_LAC_NYJ
+gsis: 59308
+column: ftn
+from: NA
+to: 6299
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_09_LA_GB
+gsis: 59300
+column: ftn
+from: NA
+to: 6291
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_09_MIA_KC
+gsis: 59296
+column: ftn
+from: NA
+to: 6287
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_09_MIN_ATL
+gsis: 59297
+column: ftn
+from: NA
+to: 6288
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_09_NYG_LV
+gsis: 59305
+column: ftn
+from: NA
+to: 6296
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_09_SEA_BAL
+gsis: 59298
+column: ftn
+from: NA
+to: 6289
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_09_TB_HOU
+gsis: 59301
+column: ftn
+from: NA
+to: 6292
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_09_TEN_PIT
+gsis: 59295
+column: ftn
+from: NA
+to: 6286
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_09_WAS_NE
+gsis: 59302
+column: ftn
+from: NA
+to: 6293
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_10_ATL_ARI
+gsis: 59317
+column: ftn
+from: NA
+to: 6308
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_10_CAR_CHI
+gsis: 59309
+column: ftn
+from: NA
+to: 6300
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_10_CLE_BAL
+gsis: 59311
+column: ftn
+from: NA
+to: 6302
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
 game_id: 2023_10_DEN_BUF
 gsis: 59322
 column: stadium
@@ -3267,6 +4887,86 @@ from: New Era Field
 to: Highmark Stadium
 reason: the gamebook has the name on the day of the game
 evidence: https://github.com/nflverse/nfldata/issues/26
+date: 2026-12-01
+
+game_id: 2023_10_DEN_BUF
+gsis: 59322
+column: ftn
+from: NA
+to: 6313
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_10_DET_LAC
+gsis: 59318
+column: ftn
+from: NA
+to: 6309
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_10_GB_PIT
+gsis: 59315
+column: ftn
+from: NA
+to: 6306
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_10_HOU_CIN
+gsis: 59312
+column: ftn
+from: NA
+to: 6303
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_10_IND_NE
+gsis: 59310
+column: ftn
+from: NA
+to: 6301
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_10_NO_MIN
+gsis: 59314
+column: ftn
+from: NA
+to: 6305
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_10_NYG_DAL
+gsis: 59319
+column: ftn
+from: NA
+to: 6310
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_10_NYJ_LV
+gsis: 59321
+column: ftn
+from: NA
+to: 6312
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
 date: 2026-12-01
 
 game_id: 2023_10_SF_JAX
@@ -3278,6 +4978,116 @@ reason: the gamebook has the name on the day of the game
 evidence: https://github.com/nflverse/nfldata/issues/26
 date: 2026-12-01
 
+game_id: 2023_10_SF_JAX
+gsis: 59313
+column: ftn
+from: NA
+to: 6304
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_10_TEN_TB
+gsis: 59316
+column: ftn
+from: NA
+to: 6307
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_10_WAS_SEA
+gsis: 59320
+column: ftn
+from: NA
+to: 6311
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_11_ARI_HOU
+gsis: 59328
+column: ftn
+from: NA
+to: 6319
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_11_CHI_DET
+gsis: 59326
+column: ftn
+from: NA
+to: 6317
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_11_CIN_BAL
+gsis: 59323
+column: ftn
+from: NA
+to: 6314
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_11_DAL_CAR
+gsis: 59324
+column: ftn
+from: NA
+to: 6315
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_11_LAC_GB
+gsis: 59327
+column: ftn
+from: NA
+to: 6318
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_11_LV_MIA
+gsis: 59330
+column: ftn
+from: NA
+to: 6321
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_11_MIN_DEN
+gsis: 59335
+column: ftn
+from: NA
+to: 6326
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_11_NYG_WAS
+gsis: 59331
+column: ftn
+from: NA
+to: 6322
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
 game_id: 2023_11_NYJ_BUF
 gsis: 59333
 column: stadium
@@ -3285,6 +5095,26 @@ from: New Era Field
 to: Highmark Stadium
 reason: the gamebook has the name on the day of the game
 evidence: https://github.com/nflverse/nfldata/issues/26
+date: 2026-12-01
+
+game_id: 2023_11_NYJ_BUF
+gsis: 59333
+column: ftn
+from: NA
+to: 6324
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_11_PHI_KC
+gsis: 59336
+column: ftn
+from: NA
+to: 6327
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
 date: 2026-12-01
 
 game_id: 2023_11_PIT_CLE
@@ -3296,6 +5126,36 @@ reason: the gamebook has the name on the day of the game
 evidence: https://github.com/nflverse/nfldata/issues/24
 date: 2026-12-01
 
+game_id: 2023_11_PIT_CLE
+gsis: 59325
+column: ftn
+from: NA
+to: 6316
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_11_SEA_LA
+gsis: 59334
+column: ftn
+from: NA
+to: 6325
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_11_TB_SF
+gsis: 59332
+column: ftn
+from: NA
+to: 6323
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
 game_id: 2023_11_TEN_JAX
 gsis: 59329
 column: stadium
@@ -3303,6 +5163,206 @@ from: TIAA Bank Stadium
 to: EverBank Stadium
 reason: the gamebook has the name on the day of the game
 evidence: https://github.com/nflverse/nfldata/issues/26
+date: 2026-12-01
+
+game_id: 2023_11_TEN_JAX
+gsis: 59329
+column: ftn
+from: NA
+to: 6320
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_12_BAL_LAC
+gsis: 59351
+column: ftn
+from: NA
+to: 6342
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_12_BUF_PHI
+gsis: 59350
+column: ftn
+from: NA
+to: 6341
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_12_CAR_TEN
+gsis: 59346
+column: ftn
+from: NA
+to: 6337
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_12_CHI_MIN
+gsis: 59352
+column: ftn
+from: NA
+to: 6343
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_12_CLE_DEN
+gsis: 59348
+column: ftn
+from: NA
+to: 6339
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_12_GB_DET
+gsis: 59337
+column: ftn
+from: NA
+to: 6328
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_12_JAX_HOU
+gsis: 59343
+column: ftn
+from: NA
+to: 6334
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_12_KC_LV
+gsis: 59349
+column: ftn
+from: NA
+to: 6340
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_12_LA_ARI
+gsis: 59347
+column: ftn
+from: NA
+to: 6338
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_12_MIA_NYJ
+gsis: 59340
+column: ftn
+from: NA
+to: 6331
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_12_NE_NYG
+gsis: 59345
+column: ftn
+from: NA
+to: 6336
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_12_NO_ATL
+gsis: 59341
+column: ftn
+from: NA
+to: 6332
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_12_PIT_CIN
+gsis: 59342
+column: ftn
+from: NA
+to: 6333
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_12_SF_SEA
+gsis: 59339
+column: ftn
+from: NA
+to: 6330
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_12_TB_IND
+gsis: 59344
+column: ftn
+from: NA
+to: 6335
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_12_WAS_DAL
+gsis: 59338
+column: ftn
+from: NA
+to: 6329
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_13_ARI_PIT
+gsis: 59357
+column: ftn
+from: NA
+to: 6348
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_13_ATL_NYJ
+gsis: 59356
+column: ftn
+from: NA
+to: 6347
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_13_CAR_TB
+gsis: 59358
+column: ftn
+from: NA
+to: 6349
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
 date: 2026-12-01
 
 game_id: 2023_13_CIN_JAX
@@ -3314,6 +5374,36 @@ reason: the gamebook has the name on the day of the game
 evidence: https://github.com/nflverse/nfldata/issues/26
 date: 2026-12-01
 
+game_id: 2023_13_CIN_JAX
+gsis: 59365
+column: ftn
+from: NA
+to: 6356
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_13_CLE_LA
+gsis: 59362
+column: ftn
+from: NA
+to: 6353
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_13_DEN_HOU
+gsis: 59361
+column: ftn
+from: NA
+to: 6352
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
 game_id: 2023_13_DET_NO
 gsis: 59355
 column: stadium
@@ -3321,6 +5411,86 @@ from: Mercedes-Benz Superdome
 to: Caesars Superdome
 reason: the gamebook has the name on the day of the game
 evidence: https://github.com/nflverse/nfldata/issues/23
+date: 2026-12-01
+
+game_id: 2023_13_DET_NO
+gsis: 59355
+column: ftn
+from: NA
+to: 6346
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_13_IND_TEN
+gsis: 59359
+column: ftn
+from: NA
+to: 6350
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_13_KC_GB
+gsis: 59364
+column: ftn
+from: NA
+to: 6355
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_13_LAC_NE
+gsis: 59354
+column: ftn
+from: NA
+to: 6345
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_13_MIA_WAS
+gsis: 59360
+column: ftn
+from: NA
+to: 6351
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_13_SEA_DAL
+gsis: 59353
+column: ftn
+from: NA
+to: 6344
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_13_SF_PHI
+gsis: 59363
+column: ftn
+from: NA
+to: 6354
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_14_BUF_KC
+gsis: 59376
+column: ftn
+from: NA
+to: 6367
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
 date: 2026-12-01
 
 game_id: 2023_14_CAR_NO
@@ -3332,6 +5502,66 @@ reason: the gamebook has the name on the day of the game
 evidence: https://github.com/nflverse/nfldata/issues/23
 date: 2026-12-01
 
+game_id: 2023_14_CAR_NO
+gsis: 59372
+column: ftn
+from: NA
+to: 6363
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_14_DEN_LAC
+gsis: 59377
+column: ftn
+from: NA
+to: 6368
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_14_DET_CHI
+gsis: 59369
+column: ftn
+from: NA
+to: 6360
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_14_GB_NYG
+gsis: 59380
+column: ftn
+from: NA
+to: 6371
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_14_HOU_NYJ
+gsis: 59373
+column: ftn
+from: NA
+to: 6364
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_14_IND_CIN
+gsis: 59370
+column: ftn
+from: NA
+to: 6361
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
 game_id: 2023_14_JAX_CLE
 gsis: 59371
 column: stadium
@@ -3339,6 +5569,96 @@ from: FirstEnergy Stadium
 to: Cleveland Browns Stadium
 reason: the gamebook has the name on the day of the game
 evidence: https://github.com/nflverse/nfldata/issues/24
+date: 2026-12-01
+
+game_id: 2023_14_JAX_CLE
+gsis: 59371
+column: ftn
+from: NA
+to: 6362
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_14_LA_BAL
+gsis: 59368
+column: ftn
+from: NA
+to: 6359
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_14_MIN_LV
+gsis: 59374
+column: ftn
+from: NA
+to: 6365
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_14_NE_PIT
+gsis: 59366
+column: ftn
+from: NA
+to: 6357
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_14_PHI_DAL
+gsis: 59378
+column: ftn
+from: NA
+to: 6369
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_14_SEA_SF
+gsis: 59375
+column: ftn
+from: NA
+to: 6366
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_14_TB_ATL
+gsis: 59367
+column: ftn
+from: NA
+to: 6358
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_14_TEN_MIA
+gsis: 59379
+column: ftn
+from: NA
+to: 6370
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_15_ATL_CAR
+gsis: 59382
+column: ftn
+from: NA
+to: 6373
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
 date: 2026-12-01
 
 game_id: 2023_15_BAL_JAX
@@ -3350,6 +5670,16 @@ reason: the gamebook has the name on the day of the game
 evidence: https://github.com/nflverse/nfldata/issues/26
 date: 2026-12-01
 
+game_id: 2023_15_BAL_JAX
+gsis: 59395
+column: ftn
+from: NA
+to: 6386
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
 game_id: 2023_15_CHI_CLE
 gsis: 59384
 column: stadium
@@ -3357,6 +5687,16 @@ from: FirstEnergy Stadium
 to: Cleveland Browns Stadium
 reason: the gamebook has the name on the day of the game
 evidence: https://github.com/nflverse/nfldata/issues/24
+date: 2026-12-01
+
+game_id: 2023_15_CHI_CLE
+gsis: 59384
+column: ftn
+from: NA
+to: 6375
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
 date: 2026-12-01
 
 game_id: 2023_15_DAL_BUF
@@ -3368,6 +5708,66 @@ reason: the gamebook has the name on the day of the game
 evidence: https://github.com/nflverse/nfldata/issues/26
 date: 2026-12-01
 
+game_id: 2023_15_DAL_BUF
+gsis: 59393
+column: ftn
+from: NA
+to: 6384
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_15_DEN_DET
+gsis: 59385
+column: ftn
+from: NA
+to: 6376
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_15_HOU_TEN
+gsis: 59390
+column: ftn
+from: NA
+to: 6381
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_15_KC_NE
+gsis: 59396
+column: ftn
+from: NA
+to: 6387
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_15_LAC_LV
+gsis: 59381
+column: ftn
+from: NA
+to: 6372
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_15_MIN_CIN
+gsis: 59383
+column: ftn
+from: NA
+to: 6374
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
 game_id: 2023_15_NYG_NO
 gsis: 59389
 column: stadium
@@ -3375,6 +5775,256 @@ from: Mercedes-Benz Superdome
 to: Caesars Superdome
 reason: the gamebook has the name on the day of the game
 evidence: https://github.com/nflverse/nfldata/issues/23
+date: 2026-12-01
+
+game_id: 2023_15_NYG_NO
+gsis: 59389
+column: ftn
+from: NA
+to: 6380
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_15_NYJ_MIA
+gsis: 59388
+column: ftn
+from: NA
+to: 6379
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_15_PHI_SEA
+gsis: 59394
+column: ftn
+from: NA
+to: 6385
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_15_PIT_IND
+gsis: 59386
+column: ftn
+from: NA
+to: 6377
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_15_SF_ARI
+gsis: 59391
+column: ftn
+from: NA
+to: 6382
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_15_TB_GB
+gsis: 59387
+column: ftn
+from: NA
+to: 6378
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_15_WAS_LA
+gsis: 59392
+column: ftn
+from: NA
+to: 6383
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_16_ARI_CHI
+gsis: 59407
+column: ftn
+from: NA
+to: 6398
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_16_BAL_SF
+gsis: 59412
+column: ftn
+from: NA
+to: 6403
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_16_BUF_LAC
+gsis: 59399
+column: ftn
+from: NA
+to: 6390
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_16_CIN_PIT
+gsis: 59398
+column: ftn
+from: NA
+to: 6389
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_16_CLE_HOU
+gsis: 59402
+column: ftn
+from: NA
+to: 6393
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_16_DAL_MIA
+gsis: 59408
+column: ftn
+from: NA
+to: 6399
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_16_DET_MIN
+gsis: 59403
+column: ftn
+from: NA
+to: 6394
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_16_GB_CAR
+gsis: 59401
+column: ftn
+from: NA
+to: 6392
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_16_IND_ATL
+gsis: 59400
+column: ftn
+from: NA
+to: 6391
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_16_JAX_TB
+gsis: 59406
+column: ftn
+from: NA
+to: 6397
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_16_LV_KC
+gsis: 59410
+column: ftn
+from: NA
+to: 6401
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_16_NE_DEN
+gsis: 59409
+column: ftn
+from: NA
+to: 6400
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_16_NO_LA
+gsis: 59397
+column: ftn
+from: NA
+to: 6388
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_16_NYG_PHI
+gsis: 59411
+column: ftn
+from: NA
+to: 6402
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_16_SEA_TEN
+gsis: 59405
+column: ftn
+from: NA
+to: 6396
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_16_WAS_NYJ
+gsis: 59404
+column: ftn
+from: NA
+to: 6395
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_17_ARI_PHI
+gsis: 59422
+column: ftn
+from: NA
+to: 6413
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_17_ATL_CHI
+gsis: 59417
+column: ftn
+from: NA
+to: 6408
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
 date: 2026-12-01
 
 game_id: 2023_17_CAR_JAX
@@ -3386,6 +6036,86 @@ reason: the gamebook has the name on the day of the game
 evidence: https://github.com/nflverse/nfldata/issues/26
 date: 2026-12-01
 
+game_id: 2023_17_CAR_JAX
+gsis: 59420
+column: ftn
+from: NA
+to: 6411
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_17_CIN_KC
+gsis: 59427
+column: ftn
+from: NA
+to: 6418
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_17_DET_DAL
+gsis: 59414
+column: ftn
+from: NA
+to: 6405
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_17_GB_MIN
+gsis: 59428
+column: ftn
+from: NA
+to: 6419
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_17_LAC_DEN
+gsis: 59426
+column: ftn
+from: NA
+to: 6417
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_17_LA_NYG
+gsis: 59421
+column: ftn
+from: NA
+to: 6412
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_17_LV_IND
+gsis: 59419
+column: ftn
+from: NA
+to: 6410
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_17_MIA_BAL
+gsis: 59415
+column: ftn
+from: NA
+to: 6406
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
 game_id: 2023_17_NE_BUF
 gsis: 59416
 column: stadium
@@ -3393,6 +6123,26 @@ from: New Era Field
 to: Highmark Stadium
 reason: the gamebook has the name on the day of the game
 evidence: https://github.com/nflverse/nfldata/issues/26
+date: 2026-12-01
+
+game_id: 2023_17_NE_BUF
+gsis: 59416
+column: ftn
+from: NA
+to: 6407
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_17_NO_TB
+gsis: 59423
+column: ftn
+from: NA
+to: 6414
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
 date: 2026-12-01
 
 game_id: 2023_17_NYJ_CLE
@@ -3404,6 +6154,46 @@ reason: the gamebook has the name on the day of the game
 evidence: https://github.com/nflverse/nfldata/issues/24
 date: 2026-12-01
 
+game_id: 2023_17_NYJ_CLE
+gsis: 59413
+column: ftn
+from: NA
+to: 6404
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_17_PIT_SEA
+gsis: 59425
+column: ftn
+from: NA
+to: 6416
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_17_SF_WAS
+gsis: 59424
+column: ftn
+from: NA
+to: 6415
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_17_TEN_HOU
+gsis: 59418
+column: ftn
+from: NA
+to: 6409
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
 game_id: 2023_18_ATL_NO
 gsis: 59440
 column: stadium
@@ -3411,6 +6201,216 @@ from: Mercedes-Benz Superdome
 to: Caesars Superdome
 reason: the gamebook has the name on the day of the game
 evidence: https://github.com/nflverse/nfldata/issues/23
+date: 2026-12-01
+
+game_id: 2023_18_ATL_NO
+gsis: 59440
+column: ftn
+from: NA
+to: 6426
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_18_BUF_MIA
+gsis: 59438
+column: ftn
+from: NA
+to: 6435
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_18_CHI_GB
+gsis: 59434
+column: ftn
+from: NA
+to: 6429
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_18_CLE_CIN
+gsis: 59432
+column: ftn
+from: NA
+to: 6423
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_18_DAL_WAS
+gsis: 59444
+column: ftn
+from: NA
+to: 6434
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_18_DEN_LV
+gsis: 59437
+column: ftn
+from: NA
+to: 6431
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_18_HOU_IND
+gsis: 59435
+column: ftn
+from: NA
+to: 6421
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_18_JAX_TEN
+gsis: 59443
+column: ftn
+from: NA
+to: 6427
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_18_KC_LAC
+gsis: 59436
+column: ftn
+from: NA
+to: 6430
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_18_LA_SF
+gsis: 59442
+column: ftn
+from: NA
+to: 6433
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_18_MIN_DET
+gsis: 59433
+column: ftn
+from: NA
+to: 6424
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_18_NYJ_NE
+gsis: 59439
+column: ftn
+from: NA
+to: 6425
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_18_PHI_NYG
+gsis: 59441
+column: ftn
+from: NA
+to: 6432
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_18_PIT_BAL
+gsis: 59430
+column: ftn
+from: NA
+to: 6420
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_18_SEA_ARI
+gsis: 59429
+column: ftn
+from: NA
+to: 6428
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_18_TB_CAR
+gsis: 59431
+column: ftn
+from: NA
+to: 6422
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_19_CLE_HOU
+gsis: 59494
+column: ftn
+from: NA
+to: 6436
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_19_GB_DAL
+gsis: 59497
+column: ftn
+from: NA
+to: 6438
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_19_LA_DET
+gsis: 59498
+column: ftn
+from: NA
+to: 6439
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_19_MIA_KC
+gsis: 59495
+column: ftn
+from: NA
+to: 6437
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_19_PHI_TB
+gsis: 59499
+column: ftn
+from: NA
+to: 6441
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
 date: 2026-12-01
 
 game_id: 2023_19_PIT_BUF
@@ -3422,6 +6422,36 @@ reason: the gamebook has the name on the day of the game
 evidence: https://github.com/nflverse/nfldata/issues/26
 date: 2026-12-01
 
+game_id: 2023_19_PIT_BUF
+gsis: 59496
+column: ftn
+from: NA
+to: 6440
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_20_GB_SF
+gsis: 59501
+column: ftn
+from: NA
+to: 6443
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_20_HOU_BAL
+gsis: 59500
+column: ftn
+from: NA
+to: 6442
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
 game_id: 2023_20_KC_BUF
 gsis: 59503
 column: stadium
@@ -3429,6 +6459,56 @@ from: New Era Field
 to: Highmark Stadium
 reason: the gamebook has the name on the day of the game
 evidence: https://github.com/nflverse/nfldata/issues/26
+date: 2026-12-01
+
+game_id: 2023_20_KC_BUF
+gsis: 59503
+column: ftn
+from: NA
+to: 6445
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_20_TB_DET
+gsis: 59502
+column: ftn
+from: NA
+to: 6444
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_21_DET_SF
+gsis: 59505
+column: ftn
+from: NA
+to: 6447
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_21_KC_BAL
+gsis: 59504
+column: ftn
+from: NA
+to: 6446
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
+date: 2026-12-01
+
+game_id: 2023_22_SF_KC
+gsis: 59506
+column: ftn
+from: NA
+to: 6448
+reason: missing in the history. The charted plays of the FTN game are those
+  of this game
+evidence: https://github.com/nflverse/nflverse-ftn/releases/tag/raw
 date: 2026-12-01
 
 game_id: 2024_01_ARI_BUF
@@ -4637,6 +7717,35 @@ reason: the gamebook has the name on the day of the game
 evidence: https://github.com/nflverse/nfldata/issues/24
 date: 2026-12-01
 
+game_id: 2025_01_KC_LAC
+gsis: 59844
+column: stadium_id
+from: LAX01
+to: SAO00
+reason: the game was played abroad, not in the stadium of the home team. NFL
+  API and gamebook have the right one
+evidence: https://github.com/nflverse/nfldata/issues/29
+date: 2026-12-01
+
+game_id: 2025_01_KC_LAC
+gsis: 59844
+column: stadium
+from: SoFi Stadium
+to: Arena Corinthians
+reason: the game was played abroad, not in the stadium of the home team. NFL
+  API and gamebook have the right one
+evidence: https://github.com/nflverse/nfldata/issues/29
+date: 2026-12-01
+
+game_id: 2025_01_KC_LAC
+gsis: 59844
+column: roof
+from: dome
+to: outdoors
+reason: the game was played in Sao Paulo, where no roof covers the field
+evidence: https://github.com/nflverse/nfldata/issues/44
+date: 2026-12-01
+
 game_id: 2025_01_NYG_WAS
 gsis: 59852
 column: stadium
@@ -4700,6 +7809,26 @@ reason: wrong state of the roof, the gamebook has the right one
 evidence: https://github.com/nflverse/nfldata/issues/44
 date: 2026-12-01
 
+game_id: 2025_04_MIN_PIT
+gsis: 59892
+column: stadium_id
+from: PIT00
+to: DUB00
+reason: the game was played abroad, not in the stadium of the home team. NFL
+  API and gamebook have the right one
+evidence: https://github.com/nflverse/nfldata/issues/29
+date: 2026-12-01
+
+game_id: 2025_04_MIN_PIT
+gsis: 59892
+column: stadium
+from: Acrisure Stadium
+to: Croke Park
+reason: the game was played abroad, not in the stadium of the home team. NFL
+  API and gamebook have the right one
+evidence: https://github.com/nflverse/nfldata/issues/29
+date: 2026-12-01
+
 game_id: 2025_04_NO_BUF
 gsis: 59894
 column: stadium
@@ -4734,6 +7863,26 @@ from: TIAA Bank Stadium
 to: EverBank Stadium
 reason: the gamebook has the name on the day of the game
 evidence: https://github.com/nflverse/nfldata/issues/26
+date: 2026-12-01
+
+game_id: 2025_05_MIN_CLE
+gsis: 59908
+column: stadium_id
+from: CLE00
+to: LON02
+reason: the game was played abroad, not in the stadium of the home team. NFL
+  API and gamebook have the right one
+evidence: https://github.com/nflverse/nfldata/issues/29
+date: 2026-12-01
+
+game_id: 2025_05_MIN_CLE
+gsis: 59908
+column: stadium
+from: FirstEnergy Stadium
+to: Tottenham Hotspur Stadium
+reason: the game was played abroad, not in the stadium of the home team. NFL
+  API and gamebook have the right one
+evidence: https://github.com/nflverse/nfldata/issues/29
 date: 2026-12-01
 
 game_id: 2025_05_NE_BUF
@@ -4781,6 +7930,26 @@ reason: the gamebook has the name on the day of the game
 evidence: https://www.espn.com/nfl/game/_/gameId/401772717
 date: 2026-12-01
 
+game_id: 2025_06_DEN_NYJ
+gsis: 59922
+column: stadium_id
+from: NYC01
+to: LON02
+reason: the game was played abroad, not in the stadium of the home team. NFL
+  API and gamebook have the right one
+evidence: https://github.com/nflverse/nfldata/issues/29
+date: 2026-12-01
+
+game_id: 2025_06_DEN_NYJ
+gsis: 59922
+column: stadium
+from: MetLife Stadium
+to: Tottenham Hotspur Stadium
+reason: the game was played abroad, not in the stadium of the home team. NFL
+  API and gamebook have the right one
+evidence: https://github.com/nflverse/nfldata/issues/29
+date: 2026-12-01
+
 game_id: 2025_06_NE_NO
 gsis: 59932
 column: stadium
@@ -4797,6 +7966,26 @@ from: TIAA Bank Stadium
 to: EverBank Stadium
 reason: the gamebook has the name on the day of the game
 evidence: https://github.com/nflverse/nfldata/issues/26
+date: 2026-12-01
+
+game_id: 2025_07_LA_JAX
+gsis: 59937
+column: stadium_id
+from: JAX00
+to: LON00
+reason: the game was played abroad, not in the stadium of the home team. NFL
+  API and gamebook have the right one
+evidence: https://github.com/nflverse/nfldata/issues/29
+date: 2026-12-01
+
+game_id: 2025_07_LA_JAX
+gsis: 59937
+column: stadium
+from: TIAA Bank Stadium
+to: Wembley Stadium
+reason: the game was played abroad, not in the stadium of the home team. NFL
+  API and gamebook have the right one
+evidence: https://github.com/nflverse/nfldata/issues/29
 date: 2026-12-01
 
 game_id: 2025_07_MIA_CLE
@@ -4869,6 +8058,35 @@ from: FedExField
 to: Northwest Stadium
 reason: the gamebook has the name on the day of the game
 evidence: https://www.espn.com/nfl/game/_/gameId/401772926
+date: 2026-12-01
+
+game_id: 2025_10_ATL_IND
+gsis: 59979
+column: stadium_id
+from: IND00
+to: BER00
+reason: the game was played abroad, not in the stadium of the home team. NFL
+  API and gamebook have the right one
+evidence: https://github.com/nflverse/nfldata/issues/29
+date: 2026-12-01
+
+game_id: 2025_10_ATL_IND
+gsis: 59979
+column: stadium
+from: Lucas Oil Stadium
+to: Olympic Stadium
+reason: the game was played abroad, not in the stadium of the home team. NFL
+  API and gamebook have the right one
+evidence: https://github.com/nflverse/nfldata/issues/29
+date: 2026-12-01
+
+game_id: 2025_10_ATL_IND
+gsis: 59979
+column: roof
+from: closed
+to: outdoors
+reason: the game was played in Berlin, where no roof covers the field
+evidence: https://github.com/nflverse/nfldata/issues/44
 date: 2026-12-01
 
 game_id: 2025_10_CLE_NYJ
@@ -4959,6 +8177,36 @@ from: New Era Field
 to: Highmark Stadium
 reason: the gamebook has the name on the day of the game
 evidence: https://github.com/nflverse/nfldata/issues/26
+date: 2026-12-01
+
+game_id: 2025_11_WAS_MIA
+gsis: 59993
+column: stadium_id
+from: MIA00
+to: MAD01
+reason: the game was played abroad, not in the stadium of the home team. NFL
+  API and gamebook have the right one
+evidence: https://github.com/nflverse/nfldata/issues/29
+date: 2026-12-01
+
+game_id: 2025_11_WAS_MIA
+gsis: 59993
+column: stadium
+from: Hard Rock Stadium
+to: Bernabeu
+reason: the game was played abroad, not in the stadium of the home team. NFL
+  API and gamebook have the right one
+evidence: https://github.com/nflverse/nfldata/issues/29
+date: 2026-12-01
+
+game_id: 2025_11_WAS_MIA
+gsis: 59993
+column: roof
+from: outdoors
+to: closed
+reason: the game was played in Madrid, the gamebook has a closed retractable
+  roof
+evidence: https://github.com/nflverse/nfldata/issues/44
 date: 2026-12-01
 
 game_id: 2025_12_ATL_NO
