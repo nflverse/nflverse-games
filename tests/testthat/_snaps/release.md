@@ -46,6 +46,14 @@
     Message
       No changes.
 
+# release_upload() needs files
+
+    Code
+      release_upload("sources", c(path, "odds.csv"))
+    Condition
+      Error:
+      ! Files to upload are missing: odds.csv
+
 # release_push_games() doesn't publish a csv with other values
 
     Code

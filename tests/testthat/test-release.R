@@ -120,10 +120,9 @@ test_that("release_upload() needs files", {
   expect_null(release_upload("sources", character()))
   # not even those that exist are uploaded
   path <- withr::local_tempfile(lines = "x")
-  expect_error(
+  expect_snapshot(
     release_upload("sources", c(path, "odds.csv")),
-    "missing: odds.csv",
-    fixed = TRUE
+    error = TRUE
   )
 })
 
