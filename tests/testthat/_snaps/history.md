@@ -30,6 +30,33 @@
       2023.csv 941a877b6ffab1b6ee00e39c2da14ee8
       2024.csv 607a81e5de804e22afd0b2691b63d94c
       2025.csv 9f03366e1c073120fe0698636b005e70
+      fixed_1999.csv ed423cae22ef946907a69c8846238605
+      fixed_2000.csv 44d08a3f52310b8b6006a1f51c5befee
+      fixed_2001.csv 7b229231d81720078ddf72a73d02c513
+      fixed_2002.csv 75341ed43891e7dc893cd2c49ed7058a
+      fixed_2003.csv 65037f47213a8da04d5ce8d127f4a328
+      fixed_2004.csv 6d12484daee9169fcba61e9057493ffe
+      fixed_2005.csv 7ffe4b6d76c322f341315ab709b6de41
+      fixed_2006.csv a87aee23e083e2181566f08748a268b0
+      fixed_2007.csv a67dc98c2017b36f825212c44b6014ec
+      fixed_2008.csv dc43e51d5889bcf2962bcddfa5c6ba92
+      fixed_2009.csv 23a4052d255c45a6e22480a36b3e6881
+      fixed_2010.csv ad345e1b2eea0548745c11dd8ef46606
+      fixed_2011.csv 68dedf782f6c681db5accf0fc1e09518
+      fixed_2012.csv fc9c7399ffc5d335ce7c21f7211176c5
+      fixed_2013.csv eb9b59d7aeca61fe611250db876f03da
+      fixed_2014.csv ebbd9cdc9b11b414ec4826fe3d790d00
+      fixed_2015.csv 2678af56cd18bb6bbb0528a222f5606e
+      fixed_2016.csv 82edac453e64b5aacb340478fd7779c2
+      fixed_2017.csv db21a68c7e9d683ad0bf713d51cd33ba
+      fixed_2018.csv cfaed9f19080fb7787b9a36125d1899f
+      fixed_2019.csv aeae920c18f48c37718bb4d5c6dd4a2c
+      fixed_2020.csv 1acf742c941829cc2fb009e0739652ab
+      fixed_2021.csv 7db27c2e2d30a1b8bd7030512de0bf1a
+      fixed_2022.csv 282b3b9d05f0f1f8cfbc4aea6378a134
+      fixed_2023.csv bdc6c36f5bf360bd3d4bc561ff3e408b
+      fixed_2024.csv db5d0bd20d0cdc94a8ee105131c00a0f
+      fixed_2025.csv 53bb7f99e8c83f2738f37287b2224c6b
 
 # history_load() fails if a season or the columns are wrong
 
