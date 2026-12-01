@@ -8,18 +8,14 @@ local_releases <- function(env = parent.frame()) {
     tag <- file.path(dir, args[2])
     switch(
       args[1],
-      list = list.files(dir),
       view = list.files(tag),
-      create = dir.create(tag),
       upload = file.copy(
         setdiff(args[-(1:2)], "--clobber"),
         tag,
         overwrite = TRUE
       ),
-      download = file.copy(
-        list.files(tag, glob2rx(gsub("'", "", args[6])), full.names = TRUE),
-        args[4],
-        overwrite = TRUE
+      download = stopifnot(
+        file.copy(file.path(tag, args[4]), args[6], overwrite = TRUE)
       )
     )
   }
@@ -31,11 +27,13 @@ local_releases <- function(env = parent.frame()) {
 
   dir.create(file.path(dir, "sources"))
   dir.create(file.path(dir, "games"))
-  for (name in release_sources) {
-    writeLines(
-      c("gsis", "1", "2"),
-      file.path(dir, "sources", paste0(name, ".csv"))
-    )
+  dir.create(dirname(sources_path("coaches")), recursive = TRUE)
+  lines <- c("gsis", "1", "2")
+  for (path in sources_path(sources_in_git)) {
+    writeLines(lines, path)
+  }
+  for (path in release_files()) {
+    writeLines(lines, file.path(dir, "sources", basename(path)))
   }
   write.csv(games, file.path(dir, "games", "games.csv"), row.names = FALSE)
   dir

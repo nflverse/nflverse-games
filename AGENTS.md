@@ -5,7 +5,8 @@
 ### Safety
 
 - This repo is public: code, logs, issues, artifacts, caches and release assets. Never put URLs of sources, raw responses, tokens or the code of private packages into it. Fetching and parsing belongs to private packages.
-- Never delete or replace assets of the releases `sources` and `backup-*` by hand, and never run `release_update()` locally, unless the maintainer asks. Coaches and other values can't be fetched again.
+- `inst/extdata/current` has the stored values that can't be fetched again (coaches, stadium names) or rarely change (IDs). The workflow writes them. Never delete rows, and fix wrong values in `inst/fixes.dcf`, because the next run would overwrite them.
+- Never run `release_update()` locally, unless the maintainer asks.
 - Workflows with secrets never run on pull requests. Don't use `pull_request_target`. Don't cache the private packages.
 - Don't work around a refused request (403) of a source.
 

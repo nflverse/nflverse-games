@@ -1,13 +1,12 @@
-# Runs an update in a workflow. The stored values of the sources are assets of
-# the release `sources`, the games those of `games`. Some stored values can't be
-# fetched again (e.g. coaches), so they must never get lost.
+# Runs an update in a workflow. The games are assets of the release `games`. The
+# stored values of the sources are either in git, where the workflow commits
+# them, or assets of the release `sources`.
 release_update <- function(now = Sys.time()) {
   release_pull()
-  release_backup(now)
   before <- release_state()
   previous <- csv_read(release_path("games.csv"), games_columns)
 
-  # the stored values are uploaded even if the games are invalid
+  # the stored values are saved even if the games are invalid
   games <- tryCatch(nflversegames(previous = previous), error = identity)
   release_push_sources(before)
   if (inherits(games, "error")) {
@@ -16,43 +15,56 @@ release_update <- function(now = Sys.time()) {
   release_push_games(games, previous, now)
 }
 
-release_sources <- c("coaches", "espn", "ftn", "gamebook", "odds", "stadium")
-
 release_path <- function(name) file.path("snapshots", "release", name)
 
-release_pull <- function() {
-  release_download("sources", dirname(sources_path("x")))
-  release_download("games", dirname(release_path("x")), "games.csv")
+# Files of the release `sources`. All of them can be fetched again.
+release_files <- function() {
+  c(sources_path(sources_in_release), coaches_checked_path())
+}
 
-  paths <- c(sources_path(release_sources), release_path("games.csv"))
-  missing <- basename(paths[!file.exists(paths)])
+release_pull <- function() {
+  git <- sources_path(sources_in_git)
+  missing <- basename(git[!file.exists(git)])
   if (length(missing) > 0) {
-    stop(
-      "Stored files are missing: ",
-      toString(missing),
-      ". Restore them from a backup, see the README.",
+    stop("Files are missing in git: ", toString(missing), call. = FALSE)
+  }
+
+  release_download("games", "games.csv", dirname(release_path("x")))
+  # an upload that failed can leave a gap
+  paths <- release_files()
+  is_there <- basename(paths) %in% release_assets("sources")
+  for (path in paths[is_there]) {
+    release_download("sources", basename(path), dirname(path))
+  }
+  if (!all(is_there)) {
+    warning(
+      "Files are missing in the release and will be fetched again: ",
+      toString(basename(paths[!is_there])),
       call. = FALSE
     )
   }
 }
 
-# Checksum and number of rows of every stored file
+# The lines of every stored file, or none if it doesn't exist
 release_state <- function() {
-  paths <- sources_path(release_sources)
-  data.frame(
-    path = paths,
-    md5 = unname(tools::md5sum(paths)),
-    rows = vapply(paths, \(x) length(readLines(x, warn = FALSE)), 1L)
-  )
+  paths <- c(sources_path(sources_in_git), release_files())
+  read <- \(x) if (file.exists(x)) readLines(x, warn = FALSE) else character()
+  lapply(stats::setNames(nm = paths), read)
 }
 
 release_push_sources <- function(before) {
   after <- release_state()
-  lost <- basename(after$path[after$rows < before$rows])
+  lost <- names(after)[lengths(after) < lengths(before)]
   if (length(lost) > 0) {
-    stop("Stored files lost rows: ", toString(lost), call. = FALSE)
+    # the workflow commits the files in git, so they mustn't stay like this
+    for (path in lost) {
+      writeLines(before[[path]], path, useBytes = TRUE)
+    }
+    stop("Stored files lost rows: ", toString(basename(lost)), call. = FALSE)
   }
-  release_upload("sources", after$path[after$md5 != before$md5])
+
+  changed <- !mapply(identical, before, after)
+  release_upload("sources", intersect(names(after)[changed], release_files()))
 }
 
 release_push_games <- function(games, previous, now) {
@@ -82,52 +94,15 @@ release_push_games <- function(games, previous, now) {
 # Its own function, because arrow is suggested
 release_write_parquet <- function(x, path) arrow::write_parquet(x, path)
 
-# One archive per day with everything that was downloaded, in one release per
-# month
-release_backup <- function(now) {
-  day <- format(now, "%Y-%m-%d", tz = "UTC")
-  tag <- paste0("backup-", substr(day, 1, 7))
-  file <- paste0(day, ".tar.gz")
-  if (!tag %in% release_tags()) {
-    release_create(tag)
-  }
-  if (file %in% release_assets(tag)) {
-    return(invisible(FALSE))
-  }
-
-  path <- file.path(tempdir(), file)
-  files <- c(sources_path(release_sources), release_path("games.csv"))
-  utils::tar(path, files, compression = "gzip", tar = "internal")
-  release_upload(tag, path)
-  invisible(TRUE)
-}
-
-release_download <- function(tag, dir, pattern = "*") {
+release_download <- function(tag, file, dir) {
   dir.create(dir, recursive = TRUE, showWarnings = FALSE)
-  args <- c("download", tag, "--dir", dir, "--pattern", shQuote(pattern))
-  release_gh(c(args, "--clobber"))
+  release_gh(c("download", tag, "--pattern", file, "--dir", dir, "--clobber"))
 }
 
 release_upload <- function(tag, paths) {
   if (length(paths) > 0) {
     release_gh(c("upload", tag, paths, "--clobber"))
   }
-}
-
-release_create <- function(tag) {
-  release_gh(c("create", tag, "--title", tag, "--notes", tag, "--latest=false"))
-}
-
-release_tags <- function() {
-  release_gh(c(
-    "list",
-    "--limit",
-    "200",
-    "--json",
-    "tagName",
-    "--jq",
-    "'.[].tagName'"
-  ))
 }
 
 release_assets <- function(tag) {

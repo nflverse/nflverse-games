@@ -9,7 +9,7 @@
 # coaches_update() doesn't give the current coach to old games
 
     Code
-      coaches <- coaches_update(games, path, now, seed)
+      coaches <- coaches_update(games, path, checked, now)
     Condition
       Warning:
       Games that started without coaches: 2026_01_AA_BB, 2026_01_EE_FF

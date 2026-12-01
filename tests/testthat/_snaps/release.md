@@ -20,21 +20,31 @@
       Error:
       ! Invalid games.
 
-# release_update() never uploads a file that lost rows
+# release_update() undoes changes of files that lost rows
 
     Code
       release_update(release_now)
     Condition
       Error:
-      ! Stored files lost rows: coaches.csv
+      ! Stored files lost rows: coaches.csv, gamebook.csv
 
-# release_update() doesn't start if a stored file is missing
+# release_update() doesn't start without the files in git
 
     Code
       release_update(release_now)
     Condition
       Error:
-      ! Stored files are missing: coaches.csv, games.csv. Restore them from a backup, see the README.
+      ! Files are missing in git: coaches.csv, stadium.csv
+
+# release_update() goes on if files of the release are missing
+
+    Code
+      release_update(release_now)
+    Condition
+      Warning:
+      Files are missing in the release and will be fetched again: odds.csv
+    Message
+      No changes.
 
 # release_push_games() doesn't publish a csv with other values
 

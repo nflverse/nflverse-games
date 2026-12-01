@@ -2,24 +2,22 @@ coaches_empty <- function() {
   data.frame(
     gsis = integer(),
     away_coach = character(),
-    home_coach = character(),
-    # the day of the last update, isn't part of the games
-    fetched = character()
+    home_coach = character()
   )
 }
 
 # ESPN only has the current head coaches. All games that haven't started get
-# them, once a day. From kickoff on, they don't change anymore.
+# them. The day of the last check is stored, so that they're only requested
+# once a day. From kickoff on, they don't change anymore.
 coaches_update <- function(
   games,
   path = sources_path("coaches"),
-  now = Sys.time(),
-  seed = coaches_seed()
+  checked = coaches_checked_path(),
+  now = Sys.time()
 ) {
   last <- sources_load(coaches_empty(), path)
-  last <- rbind(last, seed[!seed$gsis %in% last$gsis, ])
   today <- format(now, "%Y-%m-%d", tz = "UTC")
-  if (today %in% last$fetched) {
+  if (file.exists(checked) && today %in% readLines(checked)) {
     return(last)
   }
 
@@ -45,10 +43,11 @@ coaches_update <- function(
   fresh <- data.frame(
     gsis = open$gsis,
     away_coach = current$coach[match(open$away_team, current$team)],
-    home_coach = current$coach[match(open$home_team, current$team)],
-    fetched = rep(today, nrow(open))
+    home_coach = current$coach[match(open$home_team, current$team)]
   )
   coaches_report(fresh, last)
+  dir.create(dirname(checked), recursive = TRUE, showWarnings = FALSE)
+  writeLines(today, checked)
   sources_save(sources_merge(fresh, last), path)
 }
 
@@ -68,14 +67,9 @@ coaches_report <- function(fresh, last) {
   }
 }
 
-# The games of 2026 that were played before the first update. Every team had the
-# same coach in all of them.
-coaches_seed <- function() {
-  csv_read(
-    system.file("extdata", "coaches_2026.csv", package = "nflversegames"),
-    vapply(coaches_empty(), class, "")
-  )
-}
-
 # Only this function calls nflverse.espn, so that tests can replace it
 coaches_fetch <- function() as.data.frame(nflverse.espn::espn_coaches())
+
+coaches_checked_path <- function() {
+  file.path("snapshots", "sources", "coaches_checked.txt")
+}

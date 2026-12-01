@@ -26,7 +26,7 @@ jobs:
     timeout-minutes: 45
     container: ghcr.io/nflverse/r-runner:latest
     permissions:
-      # releases of this repo
+      # releases of this repo, and commits of the stored values
       contents: write
     steps:
       # read-only, for installing the private packages
@@ -49,5 +49,13 @@ jobs:
       - name: Update games
         run: Rscript auto/update_games.R
         env:
-          # write access to the releases of this repo only, and only in this step
+          # write access to this repo only
           GH_TOKEN: ${{ github.token }}
+
+      # Also if the games are invalid, because coaches and stadium names can't be
+      # fetched again. Files that lost rows were restored before.
+      - uses: nflverse/actions/commit-and-push@v1
+        if: ${{ !cancelled() }}
+        with:
+          paths: inst/extdata/current
+          message: Update stored values

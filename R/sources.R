@@ -79,8 +79,18 @@ sources_age <- function(games, now) {
   (as.numeric(now) - as.numeric(kickoff)) / 3600
 }
 
+# Values that rarely change are in git, the others in a release. Paths are
+# relative to the root of the repo, because the files are written too.
+sources_in_git <- c("coaches", "espn", "ftn", "stadium")
+sources_in_release <- c("gamebook", "odds")
+
 sources_path <- function(name) {
-  file.path("snapshots", "sources", paste0(name, ".csv"))
+  dir <- ifelse(
+    name %in% sources_in_git,
+    file.path("inst", "extdata", "current"),
+    file.path("snapshots", "sources")
+  )
+  file.path(dir, paste0(name, ".csv"))
 }
 
 # `empty` has the columns and types of the source

@@ -48,7 +48,7 @@ test_that("nflversegames() combines history, core, sources and fixes", {
   game <- games[games$game_id == "2022_01_PIT_CIN", ]
   expect_equal(c(game$roof, game$temp), c("closed", "71"))
   expect_setequal(
-    list.files("snapshots/sources"),
+    list.files("inst/extdata/current"),
     c("espn.csv", "ftn.csv", "stadium.csv")
   )
 

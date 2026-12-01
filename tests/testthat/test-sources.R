@@ -90,5 +90,15 @@ test_that("sources_load() fails if the columns changed", {
 })
 
 test_that("sources_path() has one file per source", {
-  expect_equal(sources_path("espn"), "snapshots/sources/espn.csv")
+  expect_equal(
+    sources_path(c("espn", "odds")),
+    c("inst/extdata/current/espn.csv", "snapshots/sources/odds.csv")
+  )
+  expect_setequal(
+    sources_path(sources_in_git),
+    file.path(
+      "inst/extdata/current",
+      c("coaches.csv", "espn.csv", "ftn.csv", "stadium.csv")
+    )
+  )
 })

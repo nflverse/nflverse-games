@@ -10,7 +10,7 @@ test_that("release_update() only publishes what changed", {
   games$referee <- c("José A", NA)
   local_mocked_bindings(nflversegames = function(previous) {
     expect_identical(previous, merge_history())
-    writeLines(c("gsis", "1", "2", "3"), sources_path("coaches"))
+    writeLines(c("gsis", "1", "2", "3"), sources_path("odds"))
     games
   })
   expect_snapshot(release_update(release_now))
@@ -25,74 +25,88 @@ test_that("release_update() only publishes what changed", {
     as.data.frame(arrow::read_parquet(file.path(published, "games.parquet"))),
     games
   )
-  expect_length(readLines(file.path(dir, "sources", "coaches.csv")), 4)
+  expect_length(readLines(file.path(dir, "sources", "odds.csv")), 4)
 })
 
 test_that("release_update() saves the stored values even if games are invalid", {
   dir <- local_releases()
   local_mocked_bindings(nflversegames = function(previous) {
+    writeLines(c("gsis", "1", "2", "3"), sources_path("odds"))
     writeLines(c("gsis", "1", "2", "3"), sources_path("coaches"))
     stop("Invalid games.")
   })
   before <- tools::md5sum(file.path(dir, "games", "games.csv"))
 
   expect_snapshot(release_update(release_now), error = TRUE)
-  expect_length(readLines(file.path(dir, "sources", "coaches.csv")), 4)
+  expect_length(readLines(file.path(dir, "sources", "odds.csv")), 4)
+  # the workflow commits it
+  expect_length(readLines(sources_path("coaches")), 4)
   expect_equal(tools::md5sum(file.path(dir, "games", "games.csv")), before)
 })
 
-test_that("release_update() never uploads a file that lost rows", {
+test_that("release_update() undoes changes of files that lost rows", {
   dir <- local_releases()
+  path <- sources_path("coaches")
+  lines <- c("gsis,coach", "1,Jos\u00e9", "2,B")
+  writeLines(lines, path, useBytes = TRUE)
+  before <- tools::md5sum(path)
   local_mocked_bindings(nflversegames = function(previous) {
-    writeLines(c("gsis", "1"), sources_path("coaches"))
+    writeLines(c("gsis", "1"), path)
+    writeLines(c("gsis", "1"), sources_path("gamebook"))
     writeLines(c("gsis", "1", "2", "3"), sources_path("odds"))
     merge_history()
   })
 
   expect_snapshot(release_update(release_now), error = TRUE)
-  for (name in c("coaches", "odds")) {
-    path <- file.path(dir, "sources", paste0(name, ".csv"))
-    expect_length(readLines(path), 3)
+  expect_equal(tools::md5sum(path), before)
+  for (name in c("gamebook", "odds")) {
+    asset <- file.path(dir, "sources", paste0(name, ".csv"))
+    expect_length(readLines(asset), 3)
   }
 })
 
-test_that("release_update() doesn't start if a stored file is missing", {
+test_that("release_update() doesn't start without the files in git", {
   dir <- local_releases()
-  file.remove(file.path(dir, "sources", "coaches.csv"))
-  file.remove(file.path(dir, "games", "games.csv"))
+  file.remove(sources_path(c("coaches", "stadium")))
   local_mocked_bindings(nflversegames = \(previous) stop("not called"))
 
   expect_snapshot(release_update(release_now), error = TRUE)
-  expect_length(list.files(file.path(dir, "sources")), 5)
 })
 
-test_that("release_backup() saves one archive per day", {
+test_that("release_update() goes on if files of the release are missing", {
   dir <- local_releases()
-  release_pull()
+  path <- file.path(dir, "sources", "odds.csv")
+  file.remove(path)
+  local_mocked_bindings(nflversegames = function(previous) {
+    expect_false(file.exists(sources_path("odds")))
+    writeLines(c("gsis", "1"), sources_path("odds"))
+    merge_history()
+  })
 
-  expect_true(release_backup(release_now))
-  expect_false(release_backup(release_now))
-  expect_true(release_backup(release_now + 24 * 3600))
-  expect_true(release_backup(release_now + 31 * 24 * 3600))
-  december <- file.path(dir, "backup-2026-12")
-  expect_equal(
-    list.files(december),
-    c("2026-12-01.tar.gz", "2026-12-02.tar.gz")
-  )
-  expect_equal(
-    list.files(file.path(dir, "backup-2027-01")),
-    "2027-01-01.tar.gz"
-  )
+  expect_snapshot(release_update(release_now))
+  expect_equal(readLines(path), c("gsis", "1"))
+})
 
-  # it can be restored
-  files <- utils::untar(
-    file.path(december, "2026-12-01.tar.gz"),
-    list = TRUE,
-    tar = "internal"
-  )
+test_that("release_update() uploads only files of the release that changed", {
+  dir <- local_releases()
+  writeLines("other", file.path(dir, "games", "games.rds"))
+  path <- file.path(dir, "sources", c("odds.csv", "gamebook.csv"))
+  Sys.setFileTime(path, release_now)
+  local_mocked_bindings(nflversegames = function(previous) {
+    # only the csv of the games is needed
+    expect_equal(list.files("snapshots/release"), "games.csv")
+    writeLines(c("gsis", "1", "9"), sources_path("odds"))
+    writeLines(c("gsis", "1", "9"), sources_path("espn"))
+    writeLines(c("2026-12-02", "", ""), coaches_checked_path())
+    merge_history()
+  })
+
+  suppressMessages(release_update(release_now))
+  expect_equal(readLines(path[1])[3], "9")
+  expect_equal(file.mtime(path) == release_now, c(FALSE, TRUE))
   expect_setequal(
-    files,
-    c(sources_path(release_sources), release_path("games.csv"))
+    list.files(file.path(dir, "sources")),
+    basename(release_files())
   )
 })
 
@@ -100,24 +114,6 @@ test_that("release_upload() needs files", {
   local_mocked_bindings(release_gh = \(args) stop("not called"))
 
   expect_null(release_upload("sources", character()))
-})
-
-test_that("release_update() backs up first and uploads only changed files", {
-  dir <- local_releases()
-  writeLines("other", file.path(dir, "games", "games.rds"))
-  path <- file.path(dir, "sources", c("espn.csv", "ftn.csv"))
-  Sys.setFileTime(path, release_now)
-  local_mocked_bindings(nflversegames = function(previous) {
-    expect_true("backup-2026-12" %in% list.files(dir))
-    # only the csv of the games is needed
-    expect_equal(list.files("snapshots/release"), "games.csv")
-    writeLines(c("gsis", "1", "9"), sources_path("espn"))
-    merge_history()
-  })
-
-  suppressMessages(release_update(release_now))
-  expect_equal(readLines(path[1])[3], "9")
-  expect_equal(file.mtime(path) == release_now, c(FALSE, TRUE))
 })
 
 test_that("release_push_games() doesn't publish a csv with other values", {
