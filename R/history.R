@@ -23,16 +23,19 @@ history_load <- function(dir = history_dir()) {
 }
 
 # Writes both files of a season and drops its fixes. `core` and `sources` are the
-# ones of merge_games() and `published` the games published last.
+# ones of merge_games(), `published` the games published last and `gamebook` the
+# stored gamebooks.
 history_freeze <- function(
   season,
   core,
   sources,
   published,
+  gamebook,
+  today = Sys.Date(),
   dir = file.path("inst", "extdata", "history"),
   fixes_path = file.path("inst", "fixes.dcf")
 ) {
-  if (!identical(as.integer(season), max(history_seasons(dir)) + 1L)) {
+  if (!identical(as.integer(season), history_next(dir))) {
     stop("Season ", season, " isn't the next one to freeze.", call. = FALSE)
   }
   fixes <- fixes_load(fixes_path)
@@ -40,8 +43,19 @@ history_freeze <- function(
   fixed <- merge_current(core, sources, fixes)
 
   validate_games(fixed)
-  if (!setequal(fixed$season, season) || anyNA(fixed$result)) {
-    stop("Season ", season, " isn't complete.", call. = FALSE)
+  if (!setequal(fixed$season, season)) {
+    stop("There are games of other seasons.", call. = FALSE)
+  }
+  missing <- history_missing(fixed, gamebook, today)
+  if (length(missing) > 0) {
+    stop(
+      "Season ",
+      season,
+      " isn't complete. Missing: ",
+      toString(missing),
+      ".",
+      call. = FALSE
+    )
   }
   published <- published[published$season == season, ]
   rownames(published) <- NULL
@@ -54,6 +68,30 @@ history_freeze <- function(
   lines <- readLines(fixes_path, encoding = "UTF-8")
   writeLines(fixes_drop_season(lines, season), fixes_path, useBytes = TRUE)
   invisible(fixed)
+}
+
+history_next <- function(dir = history_dir()) max(history_seasons(dir)) + 1L
+
+# What the games of a season need before it can be frozen. The API only has
+# playoff games whose teams are known, so without the Super Bowl a season can
+# look complete between two rounds.
+history_missing <- function(games, gamebook, today) {
+  cols <- c("result", "roof", "away_qb_id", "home_qb_id", "referee")
+  missing <- cols[colSums(is.na(games[cols])) > 0]
+
+  sb <- games[games$game_type %in% "SB", ]
+  if (nrow(sb) != 1) {
+    return(c("the Super Bowl", missing))
+  }
+  if (!sb$gsis %in% gamebook$gsis) {
+    return(c("the gamebook of the Super Bowl", missing))
+  }
+  # gamebooks can be corrected
+  early <- today < as.Date(sb$gameday) + 3
+  if (early || gamebook_todo(sb, gamebook, today)) {
+    missing <- c("the final check of the Super Bowl's gamebook", missing)
+  }
+  missing
 }
 
 history_save <- function(games, path) {

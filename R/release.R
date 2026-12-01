@@ -13,6 +13,23 @@ release_update <- function(now = Sys.time()) {
     stop(conditionMessage(games), call. = FALSE)
   }
   release_push_games(games, previous, now)
+  release_remind(games, as.Date(now))
+}
+
+# GitHub shows the notice on the page of the run
+release_remind <- function(games, today, season = history_next()) {
+  games <- games[games$season == season, ]
+  if (nrow(games) == 0) {
+    return(invisible())
+  }
+  gamebook <- sources_load(gamebook_empty(), sources_path("gamebook"))
+  if (length(history_missing(games, gamebook, today)) == 0) {
+    message(
+      "::notice::Season ",
+      season,
+      " is complete. Freeze it with data-raw/freeze_season.R."
+    )
+  }
 }
 
 release_path <- function(name) file.path("snapshots", "release", name)

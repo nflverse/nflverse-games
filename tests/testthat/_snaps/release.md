@@ -62,3 +62,18 @@
       Error:
       ! The csv file doesn't equal the games.
 
+# release_remind() says when the next season can be frozen
+
+    Code
+      remind(rbind(merge_history(), games))
+    Message
+      ::notice::Season 2021 is complete. Freeze it with data-raw/freeze_season.R.
+
+# release_update() reminds of the freeze, even without changes
+
+    Code
+      release_update(release_now)
+    Message
+      No changes.
+      Reminded 2026-12-01
+

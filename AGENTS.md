@@ -16,7 +16,7 @@
 - Base R and data frames, no tibbles or data.tables. Read CSVs with `csv_read()`. Function names start with the name of the file.
 - No binary data in git. In `inst/extdata/history`, `{season}.csv` has the games without manual fixes. These files are never edited. `fixed_{season}.csv` has the games as published, corrections of frozen seasons go there.
 - Corrections of frozen seasons need a reason and a link in the commit message. Nothing is computed again: result, total, weekday and rest days (also those of the next games of both teams) must be edited too, the validation checks them. ID and name of a QB must change together, and the weather is `NA` unless `roof` is `open` or `outdoors`. Accept the new checksum.
-- `inst/fixes.dcf` only has fixes of the current seasons. `data-raw/freeze_season.R` freezes a season and drops its fixes.
+- `inst/fixes.dcf` only has fixes of the current seasons. `data-raw/freeze_season.R` freezes a season and drops its fixes. The workflow shows a notice when a season is complete. Only the maintainer decides when to freeze.
 
 ### Tests
 
