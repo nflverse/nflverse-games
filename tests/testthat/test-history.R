@@ -74,8 +74,15 @@ test_that("history_freeze() writes both files and drops the fixes", {
     merge_history(),
     merge_current(core, list(), history_freeze_fix())
   )
-  freeze <- function(season = 2021, games = core, last = published) {
-    history_freeze(season, games, list(), last, dir, path)
+  book <- history_freeze_gamebook()
+  freeze <- function(
+    season = 2021,
+    games = core,
+    last = published,
+    gamebook = book
+  ) {
+    today <- history_freeze_today
+    history_freeze(season, games, list(), last, gamebook, today, dir, path)
   }
 
   expect_snapshot(error = TRUE, {
@@ -84,6 +91,7 @@ test_that("history_freeze() writes both files and drops the fixes", {
     freeze(games = replace(core, "home_score", list(c(13L, NA))))
     freeze(games = history_freeze_unplayed())
     freeze(games = history_freeze_next())
+    freeze(gamebook = gamebook_empty())
     freeze(last = merge_history())
   })
   expect_equal(list.files(dir), files)
@@ -93,9 +101,51 @@ test_that("history_freeze() writes both files and drops the fixes", {
   fixed <- csv_read(file.path(dir, "fixed_2021.csv"), games_columns)
   expect_identical(fixed, published[3:4, ], ignore_attr = "row.names")
   original <- csv_read(file.path(dir, "2021.csv"), games_columns)
-  expect_equal(original$referee, c(NA_character_, NA))
-  expect_equal(fixed$referee, c("Somebody", NA))
+  expect_equal(original$referee, c(NA, "Else"))
+  expect_equal(fixed$referee, c("Somebody", "Else"))
   expect_equal(readLines(path), c("# header", other))
+})
+
+test_that("history_missing() knows when a season is complete", {
+  games <- history_freeze_core()
+  games$referee[1] <- "Somebody"
+  book <- history_freeze_gamebook()
+  today <- history_freeze_today
+  missing <- \(x = games, gamebook = book, day = today) {
+    history_missing(x, gamebook, day)
+  }
+  expect_length(missing(), 0)
+
+  # between two rounds of the playoffs
+  expect_equal(missing(games[1, ]), "the Super Bowl")
+  for (col in c("result", "roof", "away_qb_id", "home_qb_id", "referee")) {
+    expect_equal(
+      missing(replace(games, col, list(c(NA, games[[col]][2])))),
+      col
+    )
+  }
+
+  expect_equal(
+    missing(gamebook = gamebook_empty()),
+    "the gamebook of the Super Bowl"
+  )
+  other <- replace(book, "gsis", 3L)
+  expect_equal(missing(gamebook = other), "the gamebook of the Super Bowl")
+
+  # read on the day after the game, and not again yet
+  early <- replace(book, "fetched", "2021-09-20")
+  check <- "the final check of the Super Bowl's gamebook"
+  expect_equal(missing(gamebook = early, day = today - 2), check)
+  expect_equal(missing(gamebook = early), check)
+  # it's never read again after two weeks
+  expect_length(missing(gamebook = early, day = today + 30), 0)
+})
+
+test_that("history_next() is the season after the last frozen one", {
+  dir <- withr::local_tempdir()
+  history_write(history_fixture(), dir)
+
+  expect_identical(history_next(dir), 2002L)
 })
 
 test_that("history_save() fails if the file doesn't give the same games", {

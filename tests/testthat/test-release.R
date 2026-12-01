@@ -147,3 +147,27 @@ test_that("release_push_games() doesn't publish a csv with other values", {
   )
   expect_equal(list.files(file.path(dir, "games")), "games.csv")
 })
+
+test_that("release_remind() says when the next season can be frozen", {
+  local_releases()
+  games <- history_freeze_core()
+  games$referee[1] <- "Somebody"
+  remind <- function(games, today = history_freeze_today) {
+    release_remind(games, today, 2021L)
+  }
+  expect_no_message(remind(merge_history()))
+
+  sources_save(history_freeze_gamebook(), sources_path("gamebook"))
+  expect_snapshot(remind(rbind(merge_history(), games)))
+  expect_no_message(remind(games[1, ]))
+  expect_no_message(remind(games, history_freeze_today - 1))
+})
+
+test_that("release_update() reminds of the freeze, even without changes", {
+  local_releases()
+  local_mocked_bindings(
+    release_remind = \(games, today) message("Reminded ", today)
+  )
+
+  expect_snapshot(release_update(release_now))
+})

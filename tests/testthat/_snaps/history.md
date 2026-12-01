@@ -137,12 +137,17 @@
       freeze(games = history_freeze_unplayed())
     Condition
       Error:
-      ! Season 2021 isn't complete.
+      ! Season 2021 isn't complete. Missing: result.
     Code
       freeze(games = history_freeze_next())
     Condition
       Error:
-      ! Season 2021 isn't complete.
+      ! There are games of other seasons.
+    Code
+      freeze(gamebook = gamebook_empty())
+    Condition
+      Error:
+      ! Season 2021 isn't complete. Missing: the gamebook of the Super Bowl.
     Code
       freeze(last = merge_history())
     Condition
