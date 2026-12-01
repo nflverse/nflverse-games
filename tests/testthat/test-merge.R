@@ -58,6 +58,15 @@ test_that("merge_games() prefers stored values to the core, and fixes to both", 
   expect_equal(fixed[1], "Fixed")
 })
 
+test_that("merge_games() fails if a fix is of a frozen season", {
+  frozen <- fix(gsis = "1", game_id = "2020_01_KC_LV")
+
+  expect_snapshot(
+    merge_games(merge_history(), merge_core(), list(), frozen),
+    error = TRUE
+  )
+})
+
 test_that("merge_current() fixes before computing", {
   fix_bills <- function(...) {
     fix(..., gsis = "58838", game_id = "2022_01_BUF_LA")

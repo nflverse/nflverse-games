@@ -22,6 +22,57 @@ history_load <- function(dir = history_dir()) {
   history_validate(do.call(rbind, games), history_seasons(dir))
 }
 
+# Writes both files of a season and drops its fixes. `core` and `sources` are the
+# ones of merge_games() and `published` the games published last.
+history_freeze <- function(
+  season,
+  core,
+  sources,
+  published,
+  dir = file.path("inst", "extdata", "history"),
+  fixes_path = file.path("inst", "fixes.dcf")
+) {
+  if (!identical(as.integer(season), max(history_seasons(dir)) + 1L)) {
+    stop("Season ", season, " isn't the next one to freeze.", call. = FALSE)
+  }
+  fixes <- fixes_load(fixes_path)
+  original <- merge_current(core, sources, fixes[0, ])
+  fixed <- merge_current(core, sources, fixes)
+
+  validate_games(fixed)
+  if (!setequal(fixed$season, season) || anyNA(fixed$result)) {
+    stop("Season ", season, " isn't complete.", call. = FALSE)
+  }
+  published <- published[published$season == season, ]
+  rownames(published) <- NULL
+  if (!identical(fixed, published)) {
+    stop("The games differ from the published ones.", call. = FALSE)
+  }
+
+  history_save(original, file.path(dir, paste0(season, ".csv")))
+  history_save(fixed, file.path(dir, paste0("fixed_", season, ".csv")))
+  lines <- readLines(fixes_path, encoding = "UTF-8")
+  writeLines(fixes_drop_season(lines, season), fixes_path, useBytes = TRUE)
+  invisible(fixed)
+}
+
+history_save <- function(games, path) {
+  # the csv file must give the same games again
+  tmp <- tempfile("save_", tmpdir = dirname(path))
+  on.exit(unlink(tmp))
+  utils::write.csv(
+    games,
+    tmp,
+    row.names = FALSE,
+    eol = "\n",
+    fileEncoding = "UTF-8"
+  )
+  if (!identical(csv_read(tmp, games_columns), games)) {
+    stop("The csv file doesn't equal the games.", call. = FALSE)
+  }
+  file.rename(tmp, path)
+}
+
 history_validate <- function(games, seasons) {
   problems <- c(
     "missing seasons" = !setequal(games$season, seasons) ||

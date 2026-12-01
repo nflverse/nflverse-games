@@ -88,8 +88,22 @@ validate_values <- function(games) {
   problems[["overtime without result or the other way round"]] <-
     is.na(games$overtime) != is.na(games$result)
 
+  # frozen seasons aren't computed again
+  day <- games$gameday
+  day[!fixes_is_date(day)] <- NA
+  rest <- core_rest(replace(games, "gameday", list(day)))
+  differs <- \(x, y) !mapply(identical, x, y)
+  problems[["weekday doesn't match gameday"]] <-
+    differs(games$weekday, core_weekday(day))
+  problems[["rest days don't match the dates"]] <-
+    !games$game_id %in% validate_rest_skip &
+    (differs(games$away_rest, rest$away) | differs(games$home_rest, rest$home))
+
   validate_report(problems, games)
 }
+
+# After the canceled game 2022_17_BUF_CIN, which isn't in the data
+validate_rest_skip <- c("2022_18_NE_BUF", "2022_18_BAL_CIN")
 
 # `gsis` finds games that moved to another week, and `game_id` games that had no
 # gsis yet

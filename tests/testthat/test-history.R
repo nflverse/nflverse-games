@@ -53,3 +53,60 @@ test_that("history_validate() reports every problem", {
     history_validate(games, 1999:2001)
   })
 })
+
+test_that("history_freeze() writes both files and drops the fixes", {
+  dir <- withr::local_tempdir()
+  history_write(merge_history(), dir)
+  files <- list.files(dir)
+  path <- withr::local_tempfile(fileext = ".dcf")
+  other <- c("", paste0(names(fix()), ": ", fix(game_id = "2022_01_AA_BB")))
+  writeLines(
+    c(
+      "# header",
+      "",
+      paste0(names(fix()), ": ", history_freeze_fix()),
+      other
+    ),
+    path
+  )
+  core <- history_freeze_core()
+  published <- rbind(
+    merge_history(),
+    merge_current(core, list(), history_freeze_fix())
+  )
+  freeze <- function(season = 2021, games = core, last = published) {
+    history_freeze(season, games, list(), last, dir, path)
+  }
+
+  expect_snapshot(error = TRUE, {
+    freeze(2022)
+    freeze(2020)
+    freeze(games = replace(core, "home_score", list(c(13L, NA))))
+    freeze(games = history_freeze_unplayed())
+    freeze(games = history_freeze_next())
+    freeze(last = merge_history())
+  })
+  expect_equal(list.files(dir), files)
+
+  freeze()
+  expect_setequal(list.files(dir), c(files, "2021.csv", "fixed_2021.csv"))
+  fixed <- csv_read(file.path(dir, "fixed_2021.csv"), games_columns)
+  expect_identical(fixed, published[3:4, ], ignore_attr = "row.names")
+  original <- csv_read(file.path(dir, "2021.csv"), games_columns)
+  expect_equal(original$referee, c(NA_character_, NA))
+  expect_equal(fixed$referee, c("Somebody", NA))
+  expect_equal(readLines(path), c("# header", other))
+})
+
+test_that("history_save() fails if the file doesn't give the same games", {
+  path <- file.path(withr::local_tempdir(), "2020.csv")
+  games <- merge_history()
+  history_save(games, path)
+  expect_identical(csv_read(path, games_columns), games)
+
+  games$referee <- "NA"
+  before <- readLines(path)
+  expect_snapshot(history_save(games, path), error = TRUE)
+  expect_identical(readLines(path), before)
+  expect_equal(list.files(dirname(path)), "2020.csv")
+})

@@ -60,9 +60,7 @@ merge_games <- function(history, core, sources, fixes) {
   }
   fixes_check_seasons(fixes, unique(history$season))
 
-  games <- rbind(history, merge_current(core, sources, fixes))
-  rownames(games) <- NULL
-  games
+  rbind(history, merge_current(core, sources, fixes))
 }
 
 merge_current <- function(core, sources, fixes) {

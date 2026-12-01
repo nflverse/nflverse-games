@@ -42,6 +42,11 @@ test_that("validate_games() reports every problem", {
     change(result = 3L)
     change(total = 3L)
     change(overtime = NA)
+    change(weekday = "Monday")
+    change(gameday = "2020-09-21")
+    change(gameday = "2020-13-45")
+    change(away_rest = 6L)
+    change(home_rest = NA)
     change(game_id = NA, week = NA, div_game = NA)
     change(
       game_id = "2020_01_KC_BUF",
@@ -58,6 +63,10 @@ test_that("validate_games() reports every problem", {
   games$ftn <- 1L
   games$espn <- "a"
   games$game_id <- games$game_id[1]
+  expect_snapshot(validate_games(games), error = TRUE)
+  games <- validate_fixture()
+  # as.Date() fails if the first date is wrong
+  games$gameday[1] <- "2020-13-45"
   expect_snapshot(validate_games(games), error = TRUE)
   games <- validate_season()
   games$location <- NA_character_
@@ -116,4 +125,11 @@ test_that("validate_games() never loses games, results or IDs", {
   games$week[2] <- previous$week[2]
   games$espn <- c("a", NA)
   expect_snapshot(validate_games(games, previous), error = TRUE)
+})
+
+test_that("validate_games() accepts the rest days after the canceled game", {
+  games <- history_load()
+
+  expect_contains(games$game_id, validate_rest_skip)
+  expect_identical(validate_games(games), games)
 })

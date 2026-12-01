@@ -3,7 +3,8 @@
 #' @description
 #' Combines the frozen history with the games of the current seasons. It updates
 #' the stored values of ESPN (IDs, odds, coaches), FTN, the gamebooks and the
-#' names of the stadiums, and applies the manual fixes of `inst/fixes.dcf`.
+#' names of the stadiums, and applies the manual fixes of `inst/fixes.dcf` to
+#' the current seasons.
 #'
 #' It reads and writes the stored values in the working directory, so it has to
 #' run from the root of the repo. Coaches, IDs and stadium names are in
@@ -23,8 +24,18 @@
 nflversegames <- function(seasons = core_seasons(), previous = NULL) {
   history <- history_load()
   core <- core_fetch(seasons)
+  games <- merge_games(
+    history,
+    core,
+    nflversegames_sources(core),
+    fixes_load()
+  )
+  validate_games(games, previous)
+}
+
+nflversegames_sources <- function(core) {
   espn <- espn_update(core)
-  sources <- list(
+  list(
     stadium_update(core),
     espn,
     ftn_update(core),
@@ -32,6 +43,4 @@ nflversegames <- function(seasons = core_seasons(), previous = NULL) {
     coaches_update(core),
     gamebook_update(core)
   )
-  games <- merge_games(history, core, sources, fixes_load())
-  validate_games(games, previous)
 }
