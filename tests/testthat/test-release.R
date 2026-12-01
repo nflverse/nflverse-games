@@ -104,10 +104,12 @@ test_that("release_update() uploads only files of the release that changed", {
   suppressMessages(release_update(release_now))
   expect_equal(readLines(path[1])[3], "9")
   expect_equal(file.mtime(path) == release_now, c(FALSE, TRUE))
-  expect_setequal(
+  expect_equal(
     list.files(file.path(dir, "sources")),
-    basename(release_files())
+    c("coaches_checked.txt", "gamebook.csv", "odds.csv")
   )
+  checked <- file.path(dir, "sources", "coaches_checked.txt")
+  expect_equal(readLines(checked)[1], "2026-12-02")
 })
 
 test_that("release_upload() needs files", {
