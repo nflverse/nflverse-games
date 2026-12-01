@@ -1,0 +1,53 @@
+on:
+  workflow_dispatch:
+# DRAFT: enable the schedule after the first runs were reviewed
+#  schedule:
+#    # every 15 minutes around games: Thursday to Monday in the season (UTC)
+#    - cron: '*/15 15-23 * 1,2,9-12 0,1,4,5,6'
+#    - cron: '*/15 0-6 * 1,2,9-12 0,1,2,5,6'
+#    # hourly on other days of the season
+#    - cron: '7 * * 1,2,9-12 2,3'
+#    # daily in the offseason
+#    - cron: '7 12 * 3-8 *'
+
+name: Update games
+
+# A run that starts while another one is going waits, because both would write
+# the same stored values
+concurrency:
+  group: update-games
+  cancel-in-progress: false
+
+permissions: {}
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    container: ghcr.io/nflverse/r-runner:latest
+    permissions:
+      # releases of this repo
+      contents: write
+    steps:
+      # read-only, for installing the private packages
+      - id: read-token
+        uses: nflverse/actions/app-token@v1
+        with:
+          client-id: ${{ vars.NFLVERSE_APP_CLIENT_ID }}
+          private-key: ${{ secrets.NFLVERSE_APP_PRIVATE_KEY }}
+          repositories: nflapi, nflverse-espn
+
+      - uses: nflverse/actions/setup@v1
+        with:
+          packages: nflverse/nflapi nflverse.espn=nflverse/nflverse-espn nflverse/nflreadr
+          github-pat: ${{ steps.read-token.outputs.token }}
+
+      # not part of the image
+      - name: Install pdftools
+        run: Rscript -e 'if (!requireNamespace("pdftools", quietly = TRUE)) pak::pak("pdftools")'
+
+      - name: Update games
+        run: Rscript auto/update_games.R
+        env:
+          # write access to the releases of this repo only, and only in this step
+          GH_TOKEN: ${{ github.token }}

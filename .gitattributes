@@ -1,0 +1,2 @@
+# the tests check that the files of the history never change
+inst/extdata/history/*.csv text eol=lf

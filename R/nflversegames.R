@@ -1,0 +1,36 @@
+#' Build the games data
+#'
+#' @description
+#' Combines the frozen history with the games of the current seasons. It updates
+#' the stored values of ESPN (IDs, odds, coaches), FTN, the gamebooks and the names of the stadiums, and applies the manual fixes of
+#' `inst/fixes.dcf`.
+#'
+#' The stored values are in the folder `snapshots` of the working directory. So it
+#' has to run from the root of the repo.
+#'
+#' @param seasons Seasons that aren't part of the history. Defaults to all
+#'   seasons after it.
+#' @param previous The games that were published last. If given, it's an error
+#'   to lose one of its games, results or IDs.
+#' @return A data frame with one row per game and the columns of
+#'   [nflreadr::load_schedules()], without `nfl_detail_id` and `pff`.
+#' @export
+#' @examples
+#' \dontrun{
+#' nflversegames()
+#' }
+nflversegames <- function(seasons = core_seasons(), previous = NULL) {
+  history <- history_load()
+  core <- core_fetch(seasons)
+  espn <- espn_update(core)
+  sources <- list(
+    stadium_update(core),
+    espn,
+    ftn_update(core),
+    odds_update(core, espn),
+    coaches_update(core),
+    gamebook_update(core)
+  )
+  games <- merge_games(history, core, sources, fixes_load())
+  validate_games(games, previous)
+}

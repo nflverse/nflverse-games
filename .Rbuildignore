@@ -1,0 +1,14 @@
+^LICENSE\.md$
+^data-raw$
+^.*\.Rproj$
+^\.Rproj\.user$
+^archive$
+^\.github$
+^auto$
+^[.]?air[.]toml$
+^[.]?jarl[.]toml$
+^\.claude$
+^AGENTS\.md$
+^snapshots$
+^\.gitattributes$
+^CLAUDE\.md$
