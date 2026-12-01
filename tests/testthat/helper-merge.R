@@ -1,4 +1,4 @@
-# two weeks of a season. The rest days of Lee don't follow from the dates.
+# two weeks of a season
 merge_history <- function() {
   history <- merge_fill(data.frame(
     game_id = c("2020_01_KC_LV", "2020_02_LV_KC"),
@@ -17,8 +17,8 @@ merge_history <- function() {
     gsis = 1:2,
     pfr = c("lee1", "lee2"),
     roof = c("dome", "outdoors"),
-    away_rest = c(7L, 6L),
-    home_rest = c(7L, 5L),
+    away_rest = c(7L, 10L),
+    home_rest = c(7L, 10L),
     weekday = c("Thursday", "Sunday"),
     result = c(3L, -3L),
     total = c(23L, 37L)

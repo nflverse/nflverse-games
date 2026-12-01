@@ -1,4 +1,4 @@
-# Manual fixes of wrong values. inst/fixes.dcf explains the format.
+# Manual fixes of wrong values in the current seasons. inst/fixes.dcf explains the format.
 # One record per fix. All values are text. "NA" means NA and an empty value is
 # an error.
 
@@ -223,6 +223,25 @@ fixes_apply <- function(games, fixes) {
   }
 
   games
+}
+
+# Frozen seasons are corrected in their fixed file
+fixes_check_seasons <- function(fixes, frozen) {
+  bad <- as.integer(substr(fixes$game_id, 1, 4)) %in% frozen
+  if (any(bad)) {
+    stop(
+      "Manual fixes of frozen seasons, edit fixed_{season}.csv instead: ",
+      toString(unique(fixes$game_id[bad])),
+      call. = FALSE
+    )
+  }
+}
+
+# The lines of the file without the records of a season
+fixes_drop_season <- function(lines, season) {
+  block <- cumsum(lines == "")
+  is_season <- startsWith(lines, paste0("game_id: ", season, "_"))
+  lines[!block %in% block[is_season]]
 }
 
 # A wrong `gsis` would change the wrong game. Weeks can change, teams can't.

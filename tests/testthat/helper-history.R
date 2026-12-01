@@ -13,12 +13,10 @@ history_fixture <- function(seasons = 1999:2001) {
 }
 
 history_write <- function(games, dir) {
-  games$nfl_detail_id <- NA_character_
-  games$pff <- 1L
   for (season in unique(games$season)) {
     write.csv(
       games[games$season == season, ],
-      file.path(dir, paste0(season, ".csv")),
+      file.path(dir, paste0("fixed_", season, ".csv")),
       row.names = FALSE
     )
   }

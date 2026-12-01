@@ -1,23 +1,14 @@
-test_that("the history of the package is valid and was never edited", {
+test_that("the history of the package is valid and no file changed by accident", {
   games <- history_load()
 
   expect_shape(games, dim = c(7276, length(games_columns)))
   expect_equal(unique(games$season), 1999:2025)
   expect_identical(vapply(games, class, ""), games_columns)
-  # a new season adds a line, no other line may change
+  # a new season adds two lines, and a correction changes the one of the
+  # fixed file. The others may never change.
   files <- list.files(history_dir(), full.names = TRUE)
   md5 <- paste(basename(files), unname(tools::md5sum(files)))
   expect_snapshot(writeLines(md5))
-})
-
-test_that("the fixed files are the originals with all manual fixes", {
-  history <- history_load()
-  core <- history[0, names(games_columns)]
-  games <- merge_games(history, core, list(), fixes_load())
-
-  files <- list.files(history_dir(), "^fixed_", full.names = TRUE)
-  fixed <- do.call(rbind, lapply(files, csv_read, types = games_columns))
-  expect_identical(fixed, games)
 })
 
 test_that("history_load() returns values and types unchanged", {
@@ -31,16 +22,19 @@ test_that("history_load() returns values and types unchanged", {
 test_that("history_load() fails if a season or the columns are wrong", {
   dir <- withr::local_tempdir()
   history_write(history_fixture(), dir)
-  first <- readLines(file.path(dir, "1999.csv"))
+  first <- readLines(file.path(dir, "fixed_1999.csv"))
 
   expect_snapshot(error = TRUE, {
     # a season in the wrong file
-    file.copy(file.path(dir, "2000.csv"), file.path(dir, "2002.csv"))
+    file.copy(
+      file.path(dir, "fixed_2000.csv"),
+      file.path(dir, "fixed_2002.csv")
+    )
     history_load(dir)
-    file.remove(file.path(dir, c("2000.csv", "2002.csv")))
+    file.remove(file.path(dir, c("fixed_2000.csv", "fixed_2002.csv")))
     # a gap
     history_load(dir)
-    writeLines(sub("surface", "grass", first), file.path(dir, "1999.csv"))
+    writeLines(sub("surface", "grass", first), file.path(dir, "fixed_1999.csv"))
     history_load(dir)
   })
 })

@@ -58,63 +58,31 @@ test_that("merge_games() prefers stored values to the core, and fixes to both", 
   expect_equal(fixed[1], "Fixed")
 })
 
-test_that("merge_games() fixes history and core before computing", {
+test_that("merge_current() fixes before computing", {
   fix_bills <- function(...) {
     fix(..., gsis = "58838", game_id = "2022_01_BUF_LA")
   }
-  fix_lv <- function(...) fix(..., gsis = "2", game_id = "2020_02_LV_KC")
   fixes <- rbind(
     fix_bills("home_score", "10", "40"),
-    fix_bills("gameday", "2022-09-08", "2022-09-10"),
-    fix_lv("gameday", "2020-09-20", "2020-09-21"),
-    fix_lv("home_score", "17", "27")
+    fix_bills("gameday", "2022-09-08", "2022-09-10")
   )
-  expect_no_warning(
-    games <- merge_games(merge_history(), merge_core(), list(), fixes)
-  )
+  expect_no_warning(games <- merge_current(merge_core(), list(), fixes))
 
   game <- games[games$game_id == "2022_01_BUF_LA", ]
   expect_equal(c(game$result, game$total), c(9, 71))
   expect_equal(game$weekday, "Saturday")
   expect_equal(game$pfr, "202209100ram")
-
-  expect_equal(games$result[1:2], c(3, 7))
-  expect_equal(games$weekday[1:2], c("Thursday", "Monday"))
-  expect_equal(games$pfr[1:2], c("lee1", "lee2"))
-  # only the rest days that the fix changed
-  expect_equal(games$away_rest[1:2], c(7, 11))
-  expect_equal(games$home_rest[1:2], c(7, 11))
 })
 
-test_that("merge_games() corrects the rest days of 2019 and 2021", {
-  rest <- function(season) {
-    history <- merge_history()
-    history$season <- season
-    history$game_id <- sub("2020", season, history$game_id)
-    games <- merge_games(history, merge_core(), list(), merge_no_fixes())
-    c(games$away_rest[2], games$home_rest[2])
-  }
-
-  # Lee has 6 and 5
-  expect_equal(rest(2019L), c(10, 10))
-  expect_equal(rest(2020L), c(6, 5))
-  expect_equal(rest(2021L), c(10, 10))
-})
-
-test_that("merge_games() prefers a fix of pfr to the guess", {
+test_that("merge_current() prefers a fix of pfr to the guess", {
   fixes <- rbind(
     fix("gameday", "2022-09-08", "2022-09-10", "58838", "2022_01_BUF_LA"),
-    fix("pfr", "202209100ram", "202209100buf", "58838", "2022_01_BUF_LA"),
-    fix("pfr", "lee1", "fixed", "1", "2020_01_KC_LV")
+    fix("pfr", "202209100ram", "202209100buf", "58838", "2022_01_BUF_LA")
   )
-  expect_no_warning(
-    games <- merge_games(merge_history(), merge_core(), list(), fixes)
-  )
+  expect_no_warning(games <- merge_current(merge_core(), list(), fixes))
 
-  expect_equal(
-    games$pfr[match(c("2020_01_KC_LV", "2022_01_BUF_LA"), games$game_id)],
-    c("fixed", "202209100buf")
-  )
+  row <- match("2022_01_BUF_LA", games$game_id)
+  expect_equal(games$pfr[row], "202209100buf")
 })
 
 test_that("merge_games() fails if a season is in the history and the core", {
