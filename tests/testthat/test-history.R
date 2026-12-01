@@ -10,6 +10,16 @@ test_that("the history of the package is valid and was never edited", {
   expect_snapshot(writeLines(md5))
 })
 
+test_that("the fixed files are the originals with all manual fixes", {
+  history <- history_load()
+  core <- history[0, names(games_columns)]
+  games <- merge_games(history, core, list(), fixes_load())
+
+  files <- list.files(history_dir(), "^fixed_", full.names = TRUE)
+  fixed <- do.call(rbind, lapply(files, csv_read, types = games_columns))
+  expect_identical(fixed, games)
+})
+
 test_that("history_load() returns values and types unchanged", {
   dir <- withr::local_tempdir()
   games <- history_fixture()
