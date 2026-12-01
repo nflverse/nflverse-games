@@ -1,6 +1,6 @@
 ## This package
 
-`nflversegames()` builds the games data. It loads the frozen history (`R/history.R`), fetches the current seasons (`R/api.R`, `R/core.R`, `R/venues.R`), updates the stored values of the sources (`R/sources.R` and one file per source), merges everything with the manual fixes (`R/merge.R`, `R/fixes.R`, `R/pfr.R`) and validates the result (`R/validate.R`). `release_update()` (`R/release.R`) runs it in the workflow.
+`nflversegames()` builds the games data. It loads the fixed files of the frozen history (`R/history.R`), fetches the current seasons (`R/api.R`, `R/core.R`, `R/venues.R`), updates the stored values of the sources (`R/sources.R` and one file per source), merges everything with the manual fixes of the current seasons (`R/merge.R`, `R/fixes.R`, `R/pfr.R`) and validates the result (`R/validate.R`). `release_update()` (`R/release.R`) runs it in the workflow.
 
 ### Safety
 
@@ -14,7 +14,9 @@
 ### Code
 
 - Base R and data frames, no tibbles or data.tables. Read CSVs with `csv_read()`. Function names start with the name of the file.
-- No binary data in git. Files in `inst/extdata/history` are never edited, corrections go to `inst/fixes.dcf`.
+- No binary data in git. In `inst/extdata/history`, `{season}.csv` has the games without manual fixes. These files are never edited. `fixed_{season}.csv` has the games as published, corrections of frozen seasons go there.
+- Corrections of frozen seasons need a reason and a link in the commit message. Nothing is computed again: result, total, weekday and rest days (also those of the next games of both teams) must be edited too, the validation checks them. ID and name of a QB must change together, and the weather is `NA` unless `roof` is `open` or `outdoors`. Accept the new checksum.
+- `inst/fixes.dcf` only has fixes of the current seasons. `data-raw/freeze_season.R` freezes a season and drops its fixes.
 
 ### Tests
 

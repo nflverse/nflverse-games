@@ -20,7 +20,8 @@ A data frame with one row per game and the columns of
 \description{
 Combines the frozen history with the games of the current seasons. It updates
 the stored values of ESPN (IDs, odds, coaches), FTN, the gamebooks and the
-names of the stadiums, and applies the manual fixes of \code{inst/fixes.dcf}.
+names of the stadiums, and applies the manual fixes of \code{inst/fixes.dcf} to
+the current seasons.
 
 It reads and writes the stored values in the working directory, so it has to
 run from the root of the repo. Coaches, IDs and stadium names are in

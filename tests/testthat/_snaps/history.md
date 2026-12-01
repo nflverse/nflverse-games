@@ -114,3 +114,46 @@
       Error:
       ! Invalid history: missing or duplicated gsis
 
+# history_freeze() writes both files and drops the fixes
+
+    Code
+      freeze(2022)
+    Condition
+      Error:
+      ! Season 2022 isn't the next one to freeze.
+    Code
+      freeze(2020)
+    Condition
+      Error:
+      ! Season 2020 isn't the next one to freeze.
+    Code
+      freeze(games = replace(core, "home_score", list(c(13L, NA))))
+    Condition
+      Error:
+      ! Invalid games:
+      * incomplete result: 2021_02_LV_KC
+      * overtime without result or the other way round: 2021_02_LV_KC
+    Code
+      freeze(games = history_freeze_unplayed())
+    Condition
+      Error:
+      ! Season 2021 isn't complete.
+    Code
+      freeze(games = history_freeze_next())
+    Condition
+      Error:
+      ! Season 2021 isn't complete.
+    Code
+      freeze(last = merge_history())
+    Condition
+      Error:
+      ! The games differ from the published ones.
+
+# history_save() fails if the file doesn't give the same games
+
+    Code
+      history_save(games, path)
+    Condition
+      Error:
+      ! The csv file doesn't equal the games.
+

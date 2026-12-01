@@ -21,3 +21,30 @@ history_write <- function(games, dir) {
     )
   }
 }
+
+# the season after merge_history()
+history_freeze_core <- function() {
+  core <- merge_history()
+  core$season <- 2021L
+  core$game_id <- sub("2020", "2021", core$game_id)
+  core$gameday <- c("2021-09-09", "2021-09-19")
+  core$gsis <- 3:4
+  core
+}
+
+history_freeze_fix <- function() {
+  fix("referee", "NA", "Somebody", gsis = "3", game_id = "2021_01_KC_LV")
+}
+
+history_freeze_unplayed <- function() {
+  core <- history_freeze_core()
+  core[2, c("away_score", "home_score", "overtime")] <- NA
+  core
+}
+
+history_freeze_next <- function() {
+  core <- history_freeze_core()
+  core$season <- 2023L
+  core$game_id <- sub("2021", "2023", core$game_id)
+  core
+}

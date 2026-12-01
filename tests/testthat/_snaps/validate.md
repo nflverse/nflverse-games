@@ -87,6 +87,38 @@
       ! Invalid games:
       * overtime without result or the other way round: 2020_02_LV_KC
     Code
+      change(weekday = "Monday")
+    Condition
+      Error:
+      ! Invalid games:
+      * weekday doesn't match gameday: 2020_02_LV_KC
+    Code
+      change(gameday = "2020-09-21")
+    Condition
+      Error:
+      ! Invalid games:
+      * weekday doesn't match gameday: 2020_02_LV_KC
+      * rest days don't match the dates: 2020_02_LV_KC
+    Code
+      change(gameday = "2020-13-45")
+    Condition
+      Error:
+      ! Invalid games:
+      * weekday doesn't match gameday: 2020_02_LV_KC
+      * rest days don't match the dates: 2020_02_LV_KC
+    Code
+      change(away_rest = 6L)
+    Condition
+      Error:
+      ! Invalid games:
+      * rest days don't match the dates: 2020_02_LV_KC
+    Code
+      change(home_rest = NA)
+    Condition
+      Error:
+      ! Invalid games:
+      * rest days don't match the dates: 2020_02_LV_KC
+    Code
       change(game_id = NA, week = NA, div_game = NA)
     Condition
       Error:
@@ -100,6 +132,7 @@
       Error:
       ! Invalid games:
       * team plays twice in a week: 2020_01_KC_BUF
+      * rest days don't match the dates: 2020_01_KC_BUF
     Code
       change(season = NA)
     Condition
@@ -107,6 +140,7 @@
       ! Invalid games:
       * missing season: 2020_02_LV_KC
       * game_id doesn't match season, week and teams: 2020_02_LV_KC
+      * rest days don't match the dates: 2020_02_LV_KC
     Code
       change(away_team = NA, home_team = NA, game_type = NA)
     Condition
@@ -117,6 +151,7 @@
       * missing home_team: 2020_02_LV_KC
       * game_id doesn't match season, week and teams: 2020_02_LV_KC
       * team plays twice in a week: 2020_02_LV_KC
+      * rest days don't match the dates: 2020_02_LV_KC
 
 ---
 
@@ -130,6 +165,16 @@
       * duplicated espn: 2020_01_KC_LV
       * duplicated ftn: 2020_01_KC_LV
       * game_id doesn't match season, week and teams: 2020_01_KC_LV
+
+---
+
+    Code
+      validate_games(games)
+    Condition
+      Error:
+      ! Invalid games:
+      * weekday doesn't match gameday: 2020_01_KC_LV
+      * rest days don't match the dates: 2020_01_KC_LV, 2020_02_LV_KC
 
 ---
 
