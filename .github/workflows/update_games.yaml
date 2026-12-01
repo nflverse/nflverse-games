@@ -42,10 +42,6 @@ jobs:
           packages: nflverse/nflapi nflverse.espn=nflverse/nflverse-espn nflverse/nflreadr
           github-pat: ${{ steps.read-token.outputs.token }}
 
-      # not part of the image
-      - name: Install pdftools
-        run: Rscript -e 'if (!requireNamespace("pdftools", quietly = TRUE)) pak::pak("pdftools")'
-
       - name: Update games
         run: Rscript auto/update_games.R
         env:
