@@ -26,7 +26,7 @@ jobs:
     timeout-minutes: 45
     container: ghcr.io/nflverse/r-runner:latest
     permissions:
-      # releases of this repo, and commits of the stored values
+      # releases of this repo
       contents: write
     steps:
       # read-only, for installing the private packages
@@ -52,8 +52,34 @@ jobs:
           # write access to this repo only
           GH_TOKEN: ${{ github.token }}
 
+      # main only accepts commits that passed the check, except those of the app.
+      # Its write token is minted after the update, so that no other code has it.
       # Also if the games are invalid, because coaches and stadium names can't be
       # fetched again. Files that lost rows were restored before.
+      - id: write-token
+        if: ${{ !cancelled() }}
+        uses: nflverse/actions/app-token@v1
+        with:
+          client-id: ${{ vars.NFLVERSE_APP_CLIENT_ID }}
+          private-key: ${{ secrets.NFLVERSE_APP_PRIVATE_KEY }}
+          contents: write
+
+      - name: Use the token of the app for the commit
+        if: ${{ !cancelled() }}
+        env:
+          TOKEN: ${{ steps.write-token.outputs.token }}
+        run: |
+          git config --global --add safe.directory "$(pwd)"
+          auth=$(printf 'x-access-token:%s' "$TOKEN" | base64 -w 0)
+          echo "::add-mask::$auth"
+          git remote set-url origin "https://github.com/${GITHUB_REPOSITORY}.git"
+          # replaces the credentials of the checkout, wherever they are
+          git config --local --unset-all http.https://github.com/.extraheader || true
+          git config --local --get-regexp '^includeif\.' | cut -d' ' -f1 | while read -r key; do
+            git config --local --unset-all "$key" || true
+          done
+          git config --local http.https://github.com/.extraheader "AUTHORIZATION: basic $auth"
+
       - uses: nflverse/actions/commit-and-push@v1
         if: ${{ !cancelled() }}
         with:
