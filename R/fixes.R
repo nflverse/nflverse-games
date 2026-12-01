@@ -1,4 +1,4 @@
-# Manual fixes of wrong values. See the README.
+# Manual fixes of wrong values. inst/fixes.dcf explains the format.
 # One record per fix. All values are text. "NA" means NA and an empty value is
 # an error.
 
