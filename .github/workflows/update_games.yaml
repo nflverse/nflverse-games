@@ -42,9 +42,15 @@ jobs:
           packages: nflverse/nflapi nflverse.espn=nflverse/nflverse-espn nflverse/nflreadr
           github-pat: ${{ steps.read-token.outputs.token }}
 
-      # not part of the image
+      # Not part of the image, which has no package lists either. Without it, only
+      # the gamebooks are missing, so it must not stop the update.
       - name: Install pdftools
-        run: Rscript -e 'if (!requireNamespace("pdftools", quietly = TRUE)) pak::pak("pdftools")'
+        continue-on-error: true
+        timeout-minutes: 5
+        run: |
+          apt-get update -qq
+          apt-get install -y -qq --no-install-recommends libpoppler-cpp-dev poppler-data
+          Rscript -e 'pak::pak("pdftools")' -e 'pdftools::poppler_config()$version'
 
       - name: Update games
         run: Rscript auto/update_games.R
