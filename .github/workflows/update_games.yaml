@@ -39,7 +39,7 @@ jobs:
 
       - uses: nflverse/actions/setup@v1
         with:
-          packages: nflverse/nflapi nflverse.espn=nflverse/nflverse-espn nflverse/nflreadr
+          packages: nflverse/nflapi nflverse.espn=nflverse/nflverse-espn nflversedata=nflverse/nflverse-data nflverse/nflreadr
           github-pat: ${{ steps.read-token.outputs.token }}
 
       - name: Update games
@@ -47,6 +47,9 @@ jobs:
         env:
           # write access to this repo only
           GH_TOKEN: ${{ github.token }}
+          # The default can wait longer than the job may take, and the commit
+          # of the stored values is skipped if the job times out
+          NFLVERSE.UPLOAD.MAX_TIMES: 3
 
       # main only accepts commits that passed the check, except those of the app.
       # Its write token is minted after the update, so that no other code has it.

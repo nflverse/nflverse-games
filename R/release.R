@@ -100,8 +100,13 @@ release_download <- function(tag, file, dir) {
 }
 
 release_upload <- function(tag, paths) {
+  # nflversedata only skips missing files
+  missing <- paths[!file.exists(paths)]
+  if (length(missing) > 0) {
+    stop("Files to upload are missing: ", toString(missing), call. = FALSE)
+  }
   if (length(paths) > 0) {
-    release_gh(c("upload", tag, paths, "--clobber"))
+    release_nflversedata(paths, tag)
   }
 }
 
@@ -109,11 +114,24 @@ release_assets <- function(tag) {
   release_gh(c("view", tag, "--json", "assets", "--jq", "'.assets[].name'"))
 }
 
-# Only this function calls GitHub, so that tests can replace it
+release_repo <- function() {
+  Sys.getenv("GITHUB_REPOSITORY", "nflverse/nflverse-games")
+}
+
+# Only the next two functions call GitHub, so that tests can replace them.
+# Without the timestamp of nflversedata, because ours comes last.
+release_nflversedata <- function(paths, tag) {
+  nflversedata::nflverse_upload(
+    paths,
+    tag = tag,
+    repo = release_repo(),
+    timestamp = FALSE
+  )
+}
+
 release_gh <- function(args) {
-  repo <- Sys.getenv("GITHUB_REPOSITORY", "nflverse/nflverse-games")
   out <- suppressWarnings(
-    system2("gh", c("release", args, "--repo", repo), stdout = TRUE)
+    system2("gh", c("release", args, "--repo", release_repo()), stdout = TRUE)
   )
   status <- attr(out, "status")
   if (!is.null(status)) {

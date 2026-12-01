@@ -9,11 +9,6 @@ local_releases <- function(env = parent.frame()) {
     switch(
       args[1],
       view = list.files(tag),
-      upload = file.copy(
-        setdiff(args[-(1:2)], "--clobber"),
-        tag,
-        overwrite = TRUE
-      ),
       download = stopifnot(
         file.copy(file.path(tag, args[4]), args[6], overwrite = TRUE)
       )
@@ -21,6 +16,9 @@ local_releases <- function(env = parent.frame()) {
   }
   local_mocked_bindings(
     release_gh = fake,
+    release_nflversedata = \(paths, tag) {
+      stopifnot(file.copy(paths, file.path(dir, tag), overwrite = TRUE))
+    },
     nflversegames = \(previous) games,
     .env = env
   )

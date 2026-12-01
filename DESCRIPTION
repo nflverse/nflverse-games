@@ -15,6 +15,7 @@ Suggests:
     jsonlite,
     nflapi (>= 0.12.1),
     nflverse.espn (>= 0.0.6),
+    nflversedata (>= 0.0.18),
     pdftools,
     testthat (>= 3.3.0),
     withr

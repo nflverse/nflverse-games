@@ -113,9 +113,25 @@ test_that("release_update() uploads only files of the release that changed", {
 })
 
 test_that("release_upload() needs files", {
-  local_mocked_bindings(release_gh = \(args) stop("not called"))
+  local_mocked_bindings(
+    release_nflversedata = \(paths, tag) stop("not called")
+  )
 
   expect_null(release_upload("sources", character()))
+  # not even those that exist are uploaded
+  path <- withr::local_tempfile(lines = "x")
+  expect_error(
+    release_upload("sources", c(path, "odds.csv")),
+    "missing: odds.csv",
+    fixed = TRUE
+  )
+})
+
+test_that("release_repo() is the repo of the workflow", {
+  withr::local_envvar(GITHUB_REPOSITORY = NA)
+  expect_equal(release_repo(), "nflverse/nflverse-games")
+  withr::local_envvar(GITHUB_REPOSITORY = "a/b")
+  expect_equal(release_repo(), "a/b")
 })
 
 test_that("release_push_games() doesn't publish a csv with other values", {
