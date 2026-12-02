@@ -1,9 +1,9 @@
 test_that("the history of the package is valid and no file changed by accident", {
   games <- history_load()
 
-  expect_shape(games, dim = c(7276, length(games_columns)))
+  expect_shape(games, dim = c(7276, length(nflversegames_columns)))
   expect_equal(unique(games$season), 1999:2025)
-  expect_identical(vapply(games, class, ""), games_columns)
+  expect_identical(vapply(games, class, ""), nflversegames_columns)
   # a new season adds two lines, and a correction changes the one of the
   # fixed file. The others may never change.
   files <- list.files(history_dir(), full.names = TRUE)
@@ -98,9 +98,9 @@ test_that("history_freeze() writes both files and drops the fixes", {
 
   freeze()
   expect_setequal(list.files(dir), c(files, "2021.csv", "fixed_2021.csv"))
-  fixed <- csv_read(file.path(dir, "fixed_2021.csv"), games_columns)
+  fixed <- csv_read(file.path(dir, "fixed_2021.csv"), nflversegames_columns)
   expect_identical(fixed, published[3:4, ], ignore_attr = "row.names")
-  original <- csv_read(file.path(dir, "2021.csv"), games_columns)
+  original <- csv_read(file.path(dir, "2021.csv"), nflversegames_columns)
   expect_equal(original$referee, c(NA, "Else"))
   expect_equal(fixed$referee, c("Somebody", "Else"))
   expect_equal(readLines(path), c("# header", other))

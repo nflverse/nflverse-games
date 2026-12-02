@@ -37,7 +37,7 @@ test_that("nflversegames() combines history, core, sources and fixes", {
 
   games <- nflversegames(2022)
 
-  expect_shape(games, dim = c(nrow(core) + 2, length(games_columns)))
+  expect_shape(games, dim = c(nrow(core) + 2, length(nflversegames_columns)))
   game <- games[games$game_id == "2022_01_BUF_LA", ]
   row <- match("2022_01_BUF_LA", core$game_id)
   expect_equal(game$espn, c("a", "b")[row])

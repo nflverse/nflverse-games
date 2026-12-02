@@ -18,7 +18,7 @@ history_seasons <- function(dir = history_dir()) {
 
 # Values are untouched
 history_load <- function(dir = history_dir()) {
-  games <- lapply(history_files(dir), csv_read, types = games_columns)
+  games <- lapply(history_files(dir), csv_read, types = nflversegames_columns)
   history_validate(do.call(rbind, games), history_seasons(dir))
 }
 

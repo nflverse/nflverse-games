@@ -5,7 +5,7 @@
 devtools::load_all()
 season <- history_next()
 release_pull()
-published <- csv_read(release_path("games.csv"), games_columns)
+published <- csv_read(release_path("games.csv"), nflversegames_columns)
 core <- core_fetch(season)
 sources <- nflversegames_sources(core)
 gamebook <- sources_load(gamebook_empty(), sources_path("gamebook"))

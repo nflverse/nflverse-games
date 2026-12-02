@@ -23,8 +23,8 @@ core_seasons <- function(
   frozen = history_seasons(),
   latest = nflreadr::most_recent_season(roster = TRUE)
 ) {
-  first <- max(frozen) + 1
-  seq_len(max(0, latest - first + 1)) + first - 1
+  first <- max(frozen) + 1L
+  if (latest < first) integer() else first:latest
 }
 
 # Input are the games of one full season from api_fetch_games(), because the

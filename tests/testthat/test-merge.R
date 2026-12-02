@@ -6,7 +6,7 @@ test_that("merge_games() follows the contract", {
   expect_identical(class(games), "data.frame")
   expect_identical(attr(games, "row.names"), seq_len(nrow(games)))
   expect_identical(vapply(games, class, ""), types)
-  expect_identical(games_columns, types)
+  expect_identical(nflversegames_columns, types)
   expect_equal(anyDuplicated(games$game_id), 0)
 })
 

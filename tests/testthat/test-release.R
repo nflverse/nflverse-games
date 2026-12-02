@@ -17,7 +17,7 @@ test_that("release_update() only publishes what changed", {
   expect_equal(readLines(stamp), "2026-12-01T10:00:00Z")
   published <- file.path(dir, "games")
   expect_identical(
-    csv_read(file.path(published, "games.csv"), games_columns),
+    csv_read(file.path(published, "games.csv"), nflversegames_columns),
     games
   )
   expect_identical(readRDS(file.path(published, "games.rds")), games)
