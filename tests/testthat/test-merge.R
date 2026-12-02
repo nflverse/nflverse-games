@@ -19,7 +19,12 @@ test_that("merge_games() doesn't change the history", {
 
 test_that("merge_games() adds sources by gsis and keeps the core", {
   core <- merge_core()
-  espn <- data.frame(gsis = c(99L, 58842L, 58838L), espn = c("x", "b", "a"))
+  # a game without gsis gets nothing
+  core$gsis[!core$game_id %in% c("2022_01_BUF_LA", "2022_01_PIT_CIN")][1] <- NA
+  espn <- data.frame(
+    gsis = c(99L, 58842L, 58838L, NA),
+    espn = c("x", "b", "a", "y")
+  )
   ftn <- data.frame(gsis = c(1L, 58838L), ftn = c(9L, 7L))
   games <- merge_games(
     merge_history(),
