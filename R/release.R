@@ -4,7 +4,7 @@
 release_update <- function(now = Sys.time()) {
   release_pull()
   before <- release_state()
-  previous <- csv_read(release_path("games.csv"), games_columns)
+  previous <- csv_read(release_path("games.csv"), nflversegames_columns)
 
   # the stored values are saved even if the games are invalid
   games <- tryCatch(nflversegames(previous = previous), error = identity)
@@ -32,7 +32,9 @@ release_remind <- function(games, today, season = history_next()) {
   }
 }
 
-release_path <- function(name) file.path("snapshots", "release", name)
+release_dir <- function() file.path("snapshots", "release")
+
+release_path <- function(name) file.path(release_dir(), name)
 
 # Files of the release `sources`. All of them can be fetched again.
 release_files <- function() {
@@ -46,7 +48,7 @@ release_pull <- function() {
     stop("Files are missing in git: ", toString(missing), call. = FALSE)
   }
 
-  release_download("games", "games.csv", dirname(release_path("x")))
+  release_download("games", "games.csv", release_dir())
   # an upload that failed can leave a gap
   paths <- release_files()
   is_there <- basename(paths) %in% release_assets("sources")

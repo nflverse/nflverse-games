@@ -5,7 +5,7 @@
 # that got lost.
 validate_games <- function(games, previous = NULL) {
   types <- vapply(games, \(x) class(x)[1], "")
-  if (!identical(types, games_columns)) {
+  if (!identical(types, nflversegames_columns)) {
     stop("Invalid games: wrong columns or types.", call. = FALSE)
   }
 
