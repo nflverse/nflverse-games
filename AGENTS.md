@@ -4,7 +4,7 @@
 
 ### Safety
 
-- This repo is public: code, logs, issues, artifacts, caches and release assets. Never put URLs of sources, raw responses, tokens or the code of private packages into it. Fetching and parsing belongs to private packages.
+- This repo is public: code, logs, issues, artifacts, caches and release assets. Never put URLs of outside sources, raw responses, tokens or the code of private packages into it. Fetching and parsing them belongs to private packages. Public releases of nflverse repos are no outside sources.
 - `inst/extdata/current` has the stored values that can't be fetched again (coaches, stadium names) or rarely change (IDs). The workflow writes them. Never delete rows, and fix wrong values in `inst/fixes.dcf`, because the next run would overwrite them.
 - Never run `release_update()` locally, unless the maintainer asks.
 - `main` only accepts commits that passed the check. Work on a branch and open a pull request. Only the app that commits the stored values is exempt, so don't use its token for anything else.
