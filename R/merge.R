@@ -79,7 +79,7 @@ merge_current <- function(core, sources, fixes) {
 # source has none.
 merge_sources <- function(core, sources) {
   for (source in sources) {
-    row <- match(core$gsis, source$gsis)
+    row <- match(core$gsis, source$gsis, incomparables = NA)
     for (col in setdiff(names(source), "gsis")) {
       value <- source[[col]][row]
       if (col %in% names(core)) {
