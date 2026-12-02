@@ -14,6 +14,14 @@
       Warning:
       Gamebook of 2026_05_AA_BB without home QB.
 
+# gamebook_update() asks for a missing gamebook once a day after two days
+
+    Code
+      stored <- fetch("2026-10-11", gamebook_book(gameday = "2026-10-01"))
+    Condition
+      Warning:
+      Source gamebook failed, its last good values are kept: Wrong date in 2026_05_AA_BB.
+
 # gamebook_game() fails if it's another game, and reports gaps
 
     Code

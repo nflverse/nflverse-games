@@ -76,6 +76,41 @@ test_that("gamebook_update() keeps trying and never loses values", {
   expect_equal(again[-10], stored[-10])
 })
 
+test_that("gamebook_update() asks for a missing gamebook once a day after two days", {
+  path <- withr::local_tempfile(fileext = ".csv")
+  games <- gamebook_games()[1, ]
+  asked <- 0
+  fetch <- function(today, book = NULL) {
+    local_mocked_bindings(
+      gamebook_fetch = function(id) {
+        asked <<- asked + 1
+        book
+      },
+      gamebook_rosters = \(season) gamebook_roster()
+    )
+    gamebook_update(games, path, as.Date(today), wait = 0)
+  }
+
+  # in every run on the next day
+  fetch("2026-10-09")
+  fetch("2026-10-09")
+  expect_equal(asked, 2)
+  stored <- fetch("2026-10-10")
+  expect_equal(stored, gamebook_attempt(1L, as.Date("2026-10-10")))
+  fetch("2026-10-10")
+  expect_equal(asked, 3)
+  # also if the gamebook fails
+  expect_snapshot(
+    stored <- fetch("2026-10-11", gamebook_book(gameday = "2026-10-01"))
+  )
+  expect_equal(stored$fetched, "2026-10-11")
+  fetch("2026-10-11")
+  fetch("2026-10-12")
+  # not after two weeks
+  fetch("2026-10-23")
+  expect_equal(asked, 5)
+})
+
 test_that("gamebook_todo() asks for incomplete games once a day", {
   games <- gamebook_games()[1, ]
   stored <- gamebook_empty()[1, ]
