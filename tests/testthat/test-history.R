@@ -147,16 +147,3 @@ test_that("history_next() is the season after the last frozen one", {
 
   expect_identical(history_next(dir), 2002L)
 })
-
-test_that("history_save() fails if the file doesn't give the same games", {
-  path <- file.path(withr::local_tempdir(), "2020.csv")
-  games <- merge_history()
-  history_save(games, path)
-  expect_identical(csv_read(path, games_columns), games)
-
-  games$referee <- "NA"
-  before <- readLines(path)
-  expect_snapshot(history_save(games, path), error = TRUE)
-  expect_identical(readLines(path), before)
-  expect_equal(list.files(dirname(path)), "2020.csv")
-})

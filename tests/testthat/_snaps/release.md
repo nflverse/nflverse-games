@@ -60,7 +60,7 @@
       release_push_games(games, merge_history(), release_now)
     Condition
       Error:
-      ! The csv file doesn't equal the games.
+      ! games.csv wouldn't give the same values.
 
 # release_remind() says when the next season can be frozen
 

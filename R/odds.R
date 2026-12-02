@@ -45,7 +45,7 @@ odds_update <- function(
     format(now, "%Y-%m-%dT%H:%M:%SZ", tz = "UTC"),
     nrow(fresh)
   )
-  sources_save(sources_merge(fresh, last), path)
+  csv_write(sources_merge(fresh, last), path)
 }
 
 odds_todo <- function(games, last, now, minutes) {

@@ -40,7 +40,7 @@ test_that("ftn_update() keeps the last IDs if the mapping can't be used", {
   dir <- withr::local_tempdir()
   path <- file.path(dir, "ftn.csv")
   last <- data.frame(gsis = 1:3, ftn = 1:3)
-  sources_save(last, path)
+  csv_write(last, path)
   from <- file.path(dir, "mapping.csv")
 
   # an unexpected column, and an ID that is no number

@@ -100,17 +100,3 @@ sources_load <- function(empty, path) {
   }
   csv_read(path, vapply(empty, class, ""))
 }
-
-sources_save <- function(x, path) {
-  # in other locales, write.csv() silently changes special characters
-  if (!l10n_info()[["UTF-8"]]) {
-    stop("Saving a source needs a UTF-8 locale.", call. = FALSE)
-  }
-  dir.create(dirname(path), recursive = TRUE, showWarnings = FALSE)
-  # in the same folder, so that a crash can't leave half a file
-  tmp <- tempfile("save_", tmpdir = dirname(path))
-  on.exit(unlink(tmp))
-  utils::write.csv(x, tmp, row.names = FALSE, fileEncoding = "UTF-8")
-  file.rename(tmp, path)
-  invisible(x)
-}

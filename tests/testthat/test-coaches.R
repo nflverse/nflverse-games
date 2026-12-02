@@ -49,7 +49,7 @@ test_that("coaches_update() doesn't give the current coach to old games", {
   games <- odds_games()
   now <- as.POSIXct("2026-12-01", tz = "UTC")
   stored <- data.frame(gsis = 2L, away_coach = "Old C", home_coach = "Old D")
-  sources_save(stored, path)
+  csv_write(stored, path)
   checked <- withr::local_tempfile()
   current <- data.frame(team = c("AA", "BB", "CC", "DD"), coach = "New")
   local_mocked_bindings(coaches_fetch = \() current)

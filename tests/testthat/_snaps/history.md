@@ -154,11 +154,3 @@
       Error:
       ! The games differ from the published ones.
 
-# history_save() fails if the file doesn't give the same games
-
-    Code
-      history_save(games, path)
-    Condition
-      Error:
-      ! The csv file doesn't equal the games.
-

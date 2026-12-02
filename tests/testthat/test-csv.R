@@ -64,3 +64,45 @@ test_that("csv_fail() doesn't show URLs", {
     csv_fail("https://example.com/x.csv", "unexpected columns")
   })
 })
+
+test_that("csv_write() writes what csv_read() gives back", {
+  path <- file.path(withr::local_tempdir(), "new", "x.csv")
+  x <- data.frame(
+    gsis = c(1L, NA),
+    id = c("0012", NA),
+    name = c("a \"b\", cé", ""),
+    line = c(-3.5, NA)
+  )
+
+  csv_write(x, path)
+  expect_identical(csv_read(path, vapply(x, class, "")), x)
+  # without row names
+  csv_write(x[2, ], path)
+  expect_identical(csv_read(path, vapply(x, class, ""))$line, NA_real_)
+  expect_equal(list.files(dirname(path)), "x.csv")
+})
+
+test_that("csv_write() fails without changing the file", {
+  dir <- withr::local_tempdir()
+  path <- file.path(dir, "x.csv")
+  csv_write(data.frame(a = "old"), path)
+  # a directory with a file can't be replaced
+  blocked <- file.path(dir, "blocked")
+  dir.create(blocked)
+  file.create(file.path(blocked, "y"))
+
+  expect_snapshot(error = TRUE, {
+    csv_write(data.frame(a = "NA"), path)
+    csv_write(data.frame(a = "new"), blocked)
+  })
+  expect_identical(readLines(path), c("\"a\"", "\"old\""))
+  expect_setequal(list.files(dir), c("x.csv", "blocked"))
+})
+
+test_that("csv_write() needs a UTF-8 locale", {
+  path <- withr::local_tempfile(fileext = ".csv")
+  withr::local_locale(LC_CTYPE = "C")
+
+  expect_snapshot(csv_write(data.frame(a = 1L), path), error = TRUE)
+  expect_false(file.exists(path))
+})
