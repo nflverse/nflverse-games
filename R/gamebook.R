@@ -47,7 +47,7 @@ gamebook_update <- function(
     )
     out <- sources_merge(fresh, out)
   }
-  sources_save(out, path)
+  csv_write(out, path)
 }
 
 # Final games without values. Afterwards, they are read again once a day while

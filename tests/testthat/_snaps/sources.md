@@ -40,14 +40,6 @@
       Warning:
       Source x failed, its last good values are kept: no connection
 
-# sources_save() needs a UTF-8 locale
-
-    Code
-      sources_save(data.frame(gsis = 1L), path)
-    Condition
-      Error:
-      ! Saving a source needs a UTF-8 locale.
-
 # sources_load() fails if the columns changed
 
     Code

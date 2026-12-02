@@ -24,7 +24,7 @@ ftn_update <- function(games, path = sources_path("ftn"), from = ftn_url) {
       call. = FALSE
     )
   }
-  sources_save(out, path)
+  csv_write(out, path)
 }
 
 # The mapping starts in 2022

@@ -13,5 +13,5 @@ stadium_update <- function(
   fresh <- games[!is.na(games$gsis), ]
   frozen <- sources_frozen(fresh, last, now)
   fresh <- fresh[!frozen, c("gsis", "stadium")]
-  sources_save(sources_merge(fresh, last), path)
+  csv_write(sources_merge(fresh, last), path)
 }

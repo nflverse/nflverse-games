@@ -10,7 +10,7 @@ espn_update <- function(games, path = sources_path("espn")) {
     fresh <- sources_try("espn", sources_match(espn_fetch(season), games))
     out <- sources_merge(fresh, out)
   }
-  sources_save(out, path)
+  csv_write(out, path)
 }
 
 # Only this function calls nflverse.espn, so that tests can replace it

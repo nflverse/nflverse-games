@@ -63,8 +63,8 @@ history_freeze <- function(
     stop("The games differ from the published ones.", call. = FALSE)
   }
 
-  history_save(original, file.path(dir, paste0(season, ".csv")))
-  history_save(fixed, file.path(dir, paste0("fixed_", season, ".csv")))
+  csv_write(original, file.path(dir, paste0(season, ".csv")))
+  csv_write(fixed, file.path(dir, paste0("fixed_", season, ".csv")))
   lines <- readLines(fixes_path, encoding = "UTF-8")
   writeLines(fixes_drop_season(lines, season), fixes_path, useBytes = TRUE)
   invisible(fixed)
@@ -92,23 +92,6 @@ history_missing <- function(games, gamebook, today) {
     missing <- c("the final check of the Super Bowl's gamebook", missing)
   }
   missing
-}
-
-history_save <- function(games, path) {
-  # the csv file must give the same games again
-  tmp <- tempfile("save_", tmpdir = dirname(path))
-  on.exit(unlink(tmp))
-  utils::write.csv(
-    games,
-    tmp,
-    row.names = FALSE,
-    eol = "\n",
-    fileEncoding = "UTF-8"
-  )
-  if (!identical(csv_read(tmp, games_columns), games)) {
-    stop("The csv file doesn't equal the games.", call. = FALSE)
-  }
-  file.rename(tmp, path)
 }
 
 history_validate <- function(games, seasons) {

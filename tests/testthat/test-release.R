@@ -157,7 +157,7 @@ test_that("release_remind() says when the next season can be frozen", {
   }
   expect_no_message(remind(merge_history()))
 
-  sources_save(history_freeze_gamebook(), sources_path("gamebook"))
+  csv_write(history_freeze_gamebook(), sources_path("gamebook"))
   expect_snapshot(remind(rbind(merge_history(), games)))
   expect_no_message(remind(games[1, ]))
   expect_no_message(remind(games, history_freeze_today - 1))

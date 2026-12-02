@@ -48,7 +48,7 @@ coaches_update <- function(
   coaches_report(fresh, last)
   dir.create(dirname(checked), recursive = TRUE, showWarnings = FALSE)
   writeLines(today, checked)
-  sources_save(sources_merge(fresh, last), path)
+  csv_write(sources_merge(fresh, last), path)
 }
 
 # Every change of a coach needs a look, because ESPN can be late or wrong

@@ -93,11 +93,8 @@ release_push_games <- function(games, previous, now) {
   paths <- release_path(c("games.rds", "games.parquet", "games.csv"))
   saveRDS(games, paths[1])
   release_write_parquet(games, paths[2])
-  utils::write.csv(games, paths[3], row.names = FALSE, fileEncoding = "UTF-8")
   # what others read must be what was validated
-  if (!identical(csv_read(paths[3], games_columns), games)) {
-    stop("The csv file doesn't equal the games.", call. = FALSE)
-  }
+  csv_write(games, paths[3])
 
   timestamp <- release_path("timestamp.txt")
   writeLines(format(now, "%Y-%m-%dT%H:%M:%SZ", tz = "UTC"), timestamp)

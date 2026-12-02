@@ -54,34 +54,18 @@ test_that("sources_try() turns errors into warnings", {
   expect_equal(sources_try("x", 1), 1)
 })
 
-test_that("sources_save() and sources_load() keep values and types", {
-  dir <- withr::local_tempdir()
-  path <- file.path(dir, "new", "x.csv")
-  x <- data.frame(
-    gsis = c(1L, NA),
-    id = c("0012", NA),
-    name = c("a \"b\", cé", "")
-  )
+test_that("sources_load() reads the stored values, or none", {
+  path <- file.path(withr::local_tempdir(), "x.csv")
+  x <- data.frame(gsis = c(1L, NA), id = c("0012", NA))
 
-  expect_equal(sources_load(x[0, ], path), x[0, ])
-  sources_save(x, path)
+  expect_identical(sources_load(x[0, ], path), x[0, ])
+  csv_write(x, path)
   expect_identical(sources_load(x[0, ], path), x)
-  sources_save(x[1, ], path)
-  expect_identical(sources_load(x[0, ], path), x[1, ])
-  expect_equal(list.files(dirname(path)), "x.csv")
-})
-
-test_that("sources_save() needs a UTF-8 locale", {
-  path <- withr::local_tempfile(fileext = ".csv")
-  withr::local_locale(LC_CTYPE = "C")
-
-  expect_snapshot(sources_save(data.frame(gsis = 1L), path), error = TRUE)
-  expect_false(file.exists(path))
 })
 
 test_that("sources_load() fails if the columns changed", {
   path <- file.path(withr::local_tempdir(), "x.csv")
-  sources_save(data.frame(gsis = 1L, other = "a"), path)
+  csv_write(data.frame(gsis = 1L, other = "a"), path)
 
   expect_snapshot(
     sources_load(data.frame(gsis = 1L, id = "a"), path),
