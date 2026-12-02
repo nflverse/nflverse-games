@@ -45,14 +45,28 @@ gamebook_update <- function(
       "gamebook",
       gamebook_game(game, book[[1]], roster, today)
     )
+    # from two days after the game on, the game is asked for once a day and not
+    # in every run, see gamebook_todo()
+    if (is.null(fresh) && today - as.Date(game$gameday) >= 2) {
+      fresh <- gamebook_attempt(game$gsis, today)
+    }
     out <- sources_merge(fresh, out)
   }
   csv_write(out, path)
 }
 
-# Final games without values. Afterwards, they are read again once a day while
-# something is missing, and once after three days, because gamebooks can be
-# corrected. Both stop after two weeks.
+gamebook_attempt <- function(gsis, today) {
+  out <- gamebook_empty()[1, ]
+  rownames(out) <- NULL
+  out$gsis <- gsis
+  out$fetched <- format(today)
+  out
+}
+
+# Final games without stored values. Afterwards, they are read again once a day
+# while something is missing, and once after three days, because gamebooks can
+# be corrected. Both stop after two weeks. From two days after the game on,
+# gamebook_update() also stores attempts without values, so that this applies.
 gamebook_todo <- function(games, stored, today) {
   row <- match(games$gsis, stored$gsis)
   fetched <- as.Date(stored$fetched[row])
