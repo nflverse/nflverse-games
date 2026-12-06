@@ -1,6 +1,6 @@
-# Triggered with `gh workflow run` by the crontab of an nflverse server:
-# every 15 minutes 13:00-06:59 UTC in the season, hourly otherwise, daily in
-# the offseason
+# Triggered with `gh workflow run` by the crontab of an nflverse server, in
+# New York time like the kickoffs: every 15 minutes 08:00-01:59 ET in the
+# season, hourly otherwise, daily in the offseason
 on:
   workflow_dispatch:
 
