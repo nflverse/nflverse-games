@@ -14,4 +14,4 @@ espn_update <- function(games, path = sources_path("espn")) {
 }
 
 # Only this function calls nflverse.espn, so that tests can replace it
-espn_fetch <- function(season) nflverse.espn::espn_games(season)
+espn_fetch <- function(season) as.data.frame(nflverse.espn::espn_games(season))
