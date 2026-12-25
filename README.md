@@ -2,7 +2,7 @@
 
 Builds the nflverse games data: one row per game since 1999, with schedule, result, IDs, odds, coaches, starting quarterbacks, stadium, roof and weather.
 
-This is work in progress. The data aren't used by nflreadr yet, and the update only runs when it's started by hand.
+This is work in progress. The data aren't used by nflreadr yet. The crontab of an nflverse server starts the update: every 15 minutes on most of the day in the season, and once a day in the offseason. The [status page](https://status.nflverse.com) has the schedule and the latest runs.
 
 ## Data
 
