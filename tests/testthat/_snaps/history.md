@@ -48,15 +48,15 @@
       fixed_2014.csv ebbd9cdc9b11b414ec4826fe3d790d00
       fixed_2015.csv 2678af56cd18bb6bbb0528a222f5606e
       fixed_2016.csv 82edac453e64b5aacb340478fd7779c2
-      fixed_2017.csv db21a68c7e9d683ad0bf713d51cd33ba
-      fixed_2018.csv cfaed9f19080fb7787b9a36125d1899f
+      fixed_2017.csv 24f4459431613723956ca84733fd24f3
+      fixed_2018.csv 6a5253be0e0aa1cac9641e63856836c5
       fixed_2019.csv aeae920c18f48c37718bb4d5c6dd4a2c
       fixed_2020.csv 1acf742c941829cc2fb009e0739652ab
       fixed_2021.csv 7db27c2e2d30a1b8bd7030512de0bf1a
       fixed_2022.csv 282b3b9d05f0f1f8cfbc4aea6378a134
-      fixed_2023.csv bdc6c36f5bf360bd3d4bc561ff3e408b
-      fixed_2024.csv db5d0bd20d0cdc94a8ee105131c00a0f
-      fixed_2025.csv 53bb7f99e8c83f2738f37287b2224c6b
+      fixed_2023.csv 60b4f76e2f4c8cf7bbfeb17bea40af87
+      fixed_2024.csv ba57e0e3c52392659abf27deee747156
+      fixed_2025.csv be31846f1c1e56e8309801bdb33b73d3
 
 # history_load() fails if a season or the columns are wrong
 
